@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-05 Step Chapter Marker — Box-Free Minimal</title>
+<style>
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: normal; }
+  @font-face { font-family: 'Nunito'; src: url('../../brand/fonts/Nunito-Variable.ttf') format('truetype'); font-weight: 400 800; font-style: normal; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  body.preview-bg { background: linear-gradient(155deg, #2B2824 0%, #3F3931 55%, #221F1C 100%); }
+
+  .anchor {
+    position: absolute; top: 270px; left: 92px;
+    display: flex; align-items: center; gap: 26px;
+  }
+  .anchor.pos-lower { top: auto; bottom: 430px; }
+
+  .num-ring { width: 82px; height: 82px; flex-shrink: 0; overflow: visible; }
+  .hairline { width: 0px; height: 2px; background: #E2956B; opacity: 0.9; }
+  .word {
+    font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 74px;
+    line-height: 1; color: #FAF7F2; letter-spacing: -0.01em;
+    text-shadow: 0 4px 20px rgba(12, 10, 8, 0.72), 0 1px 3px rgba(12, 10, 8, 0.85);
+    opacity: 0; transform: translateX(-14px);
+  }
+</style>
+</head>
+<body>
+<div class="anchor" id="anchor">
+  <svg class="num-ring" viewBox="0 0 82 82">
+    <circle id="ringArc" cx="41" cy="41" r="36" fill="rgba(22,20,18,0.28)" stroke="#E2956B" stroke-width="2.2" stroke-linecap="round" transform="rotate(-90 41 41)"/>
+    <text id="numTxt" x="41" y="49" text-anchor="middle" fill="#FAF7F2"
+          font-family="Nunito" font-size="24" font-weight="800" letter-spacing="2" opacity="0">04</text>
+  </svg>
+  <div class="hairline" id="line"></div>
+  <div class="word" id="word">Return</div>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+if (params.get('bg') !== 'transparent') document.body.classList.add('preview-bg');
+if (params.get('pos') === 'lower') document.getElementById('anchor').classList.add('pos-lower');
+if (params.get('num')) document.getElementById('numTxt').textContent = params.get('num');
+if (params.get('title')) document.getElementById('word').textContent = params.get('title');
+
+const ringArc = document.getElementById('ringArc');
+const RL = 2 * Math.PI * 36;
+ringArc.style.strokeDasharray = RL;
+ringArc.style.strokeDashoffset = RL;
+
+const numTxt = document.getElementById('numTxt');
+const line = document.getElementById('line');
+const word = document.getElementById('word');
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+
+window.DURATION = 4.0;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const fadeOut = t > 3.35 ? (1 - easeOut((t - 3.35) / 0.65)) : 1.0;
+
+  const rP = easeOut((t - 0.1) / 0.85);
+  ringArc.style.strokeDashoffset = (RL * (1 - rP)).toFixed(2);
+  ringArc.style.opacity = fadeOut.toFixed(3);
+  numTxt.setAttribute('opacity', (easeOut((t - 0.25) / 0.5) * fadeOut).toFixed(3));
+
+  const lP = easeOut((t - 0.45) / 0.5);
+  line.style.width = `${(lP * 48).toFixed(2)}px`;
+  line.style.opacity = (lP * fadeOut * 0.9).toFixed(3);
+
+  const wP = easeOut((t - 0.55) / 0.65);
+  word.style.opacity = (wP * fadeOut).toFixed(3);
+  word.style.transform = `translateX(${((1 - wP) * -14).toFixed(2)}px)`;
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

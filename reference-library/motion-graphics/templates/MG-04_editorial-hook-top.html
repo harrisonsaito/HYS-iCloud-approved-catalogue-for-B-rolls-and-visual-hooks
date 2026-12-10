@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-04 Editorial Hook Top — Minimal</title>
+<style>
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: normal; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Italic-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  body.preview-bg { background: linear-gradient(160deg, #2D2A26 0%, #3E3932 50%, #24211E 100%); }
+
+  .top-scrim {
+    position: absolute; top: 0; left: 0; right: 0; height: 600px;
+    background: linear-gradient(180deg, rgba(20, 18, 16, 0.66) 0%, rgba(20, 18, 16, 0.36) 55%, rgba(20, 18, 16, 0) 100%);
+    opacity: 0; pointer-events: none;
+  }
+
+  .hook-wrap {
+    position: absolute; top: 255px; left: 95px; right: 125px;
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+  }
+
+  .line-mask { overflow: hidden; padding: 3px 10px; }
+  .line-text {
+    font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 76px;
+    line-height: 1.08; letter-spacing: -0.012em; color: #FAF7F2;
+    text-shadow: 0 4px 22px rgba(15, 13, 11, 0.7), 0 1px 3px rgba(15, 13, 11, 0.85);
+    transform: translateY(105%); opacity: 0;
+  }
+  .line-text em { font-style: italic; color: #E2956B; font-weight: 500; }
+
+  .accent-rule {
+    margin-top: 24px; height: 2px; width: 0px; border-radius: 2px;
+    background: linear-gradient(90deg, rgba(226,149,107,0), #E2956B, rgba(226,149,107,0));
+  }
+</style>
+</head>
+<body>
+<div class="top-scrim" id="scrim"></div>
+<div class="hook-wrap">
+  <div class="line-mask"><div class="line-text" id="line1">When pushing through</div></div>
+  <div class="line-mask"><div class="line-text" id="line2">stops <em>working</em></div></div>
+  <div class="accent-rule" id="rule"></div>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+if (params.get('bg') !== 'transparent') document.body.classList.add('preview-bg');
+if (params.get('line1')) document.getElementById('line1').innerHTML = params.get('line1');
+if (params.get('line2') !== null) {
+  const l2 = params.get('line2');
+  document.getElementById('line2').innerHTML = l2;
+  if (!l2) document.getElementById('line2').parentElement.style.display = 'none';
+}
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+
+const scrim = document.getElementById('scrim');
+const line1 = document.getElementById('line1');
+const line2 = document.getElementById('line2');
+const rule = document.getElementById('rule');
+
+window.DURATION = 4.5;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const fadeOut = t > 3.85 ? (1 - easeOut((t - 3.85) / 0.65)) : 1.0;
+  scrim.style.opacity = (easeOut(t / 0.6) * fadeOut).toFixed(3);
+
+  const l1 = easeOut((t - 0.18) / 0.7);
+  line1.style.opacity = (l1 * fadeOut).toFixed(3);
+  line1.style.transform = `translateY(${((1 - l1) * 105).toFixed(2)}%)`;
+
+  const l2 = easeOut((t - 0.4) / 0.7);
+  line2.style.opacity = (l2 * fadeOut).toFixed(3);
+  line2.style.transform = `translateY(${((1 - l2) * 105).toFixed(2)}%)`;
+
+  const rP = easeOut((t - 0.75) / 0.7);
+  rule.style.width = `${(rP * 190).toFixed(2)}px`;
+  rule.style.opacity = (rP * fadeOut).toFixed(3);
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

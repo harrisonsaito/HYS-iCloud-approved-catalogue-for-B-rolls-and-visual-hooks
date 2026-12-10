@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-06 Archival Photo Frame — Visual First</title>
+<style>
+  @font-face { font-family: 'Lora'; src: url('../../brand/fonts/Lora-Italic-Variable.ttf') format('truetype'); font-weight: 400 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  body.preview-bg { background: radial-gradient(circle at 50% 42%, #322E29 0%, #1F1C19 100%); }
+
+  .stage {
+    position: relative; width: 1080px; height: 1920px;
+    display: flex; align-items: center; justify-content: center;
+    padding: 260px 95px 380px 95px;
+  }
+
+  .photo-card {
+    position: relative; width: 840px; padding: 30px 30px 58px 30px;
+    background: #F5F0E6; border-radius: 5px;
+    box-shadow: 0 38px 92px rgba(10, 9, 8, 0.56), 0 6px 18px rgba(10, 9, 8, 0.34);
+    opacity: 0; transform: translateY(38px) rotate(-1.5deg) scale(0.96);
+  }
+  .paper-grain {
+    position: absolute; inset: 0; pointer-events: none; opacity: 0.08; mix-blend-mode: multiply; border-radius: 5px;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .photo-viewport {
+    position: relative; width: 100%; height: 660px; overflow: hidden;
+    background: #2C2925; border: 1px solid rgba(27, 26, 24, 0.12);
+  }
+  .photo-img { width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: center center; }
+  .photo-placeholder {
+    width: 100%; height: 100%;
+    background: linear-gradient(145deg, #433D35 0%, #6A5D4D 48%, #342F29 100%);
+  }
+  .annotation-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+  .whisper-caption {
+    margin-top: 22px; text-align: center;
+    font-family: 'Lora', serif; font-style: italic; font-size: 28px; color: #544F48;
+    min-height: 10px;
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="photo-card" id="card">
+    <div class="paper-grain"></div>
+    <div class="photo-viewport">
+      <div id="mediaSlot" style="width:100%;height:100%;">
+        <div class="photo-placeholder" id="placeholder"></div>
+      </div>
+      <svg class="annotation-svg" viewBox="0 0 780 660">
+        <path id="inkCircle" d="M 390 206 C 474 200, 534 256, 528 334 C 522 414, 456 464, 378 458 C 298 452, 248 394, 256 316 C 264 242, 330 202, 410 212"
+              fill="none" stroke="#C96F4B" stroke-width="6.2" stroke-linecap="round" opacity="0.92"/>
+      </svg>
+    </div>
+    <div class="whisper-caption" id="caption"></div>
+  </div>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+if (params.get('bg') !== 'transparent') document.body.classList.add('preview-bg');
+const cap = params.get('caption') || '';
+const capEl = document.getElementById('caption');
+if (cap) { capEl.textContent = cap; } else { capEl.style.display = 'none'; }
+const showCircle = params.get('circle') !== 'none';
+
+const imgPath = params.get('img');
+let mediaEl = document.getElementById('placeholder');
+if (imgPath) {
+  const img = document.createElement('img');
+  img.className = 'photo-img';
+  img.src = imgPath;
+  const slot = document.getElementById('mediaSlot');
+  slot.innerHTML = '';
+  slot.appendChild(img);
+  mediaEl = img;
+}
+
+const inkCircle = document.getElementById('inkCircle');
+const CL = inkCircle.getTotalLength();
+inkCircle.style.strokeDasharray = CL;
+inkCircle.style.strokeDashoffset = CL;
+if (!showCircle) inkCircle.style.display = 'none';
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+
+const card = document.getElementById('card');
+window.DURATION = 5.5;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const fadeOut = t > 4.85 ? (1 - easeOut((t - 4.85) / 0.65)) : 1.0;
+  const enter = easeOut((t - 0.1) / 0.9);
+  const drift = t / window.DURATION;
+  const rot = -1.6 + 0.7 * drift;
+  const scale = 0.95 + 0.05 * enter + 0.018 * drift;
+
+  card.style.opacity = (enter * fadeOut).toFixed(3);
+  card.style.transform = `translateY(${((1 - enter) * 44).toFixed(2)}px) rotate(${rot.toFixed(3)}deg) scale(${scale.toFixed(4)})`;
+
+  if (mediaEl) mediaEl.style.transform = `scale(${(1.0 + 0.06 * drift).toFixed(4)})`;
+
+  if (showCircle) {
+    const cP = easeOut((t - 1.4) / 1.2);
+    inkCircle.style.strokeDashoffset = (CL * (1 - cP)).toFixed(2);
+  }
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

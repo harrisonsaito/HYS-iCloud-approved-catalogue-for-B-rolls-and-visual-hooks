@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-07 Closing Enso Card — Minimal</title>
+<style>
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: normal; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Italic-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #1B1A18; }
+  body.bg-paper { background: radial-gradient(circle at 50% 45%, #FAF7F0 0%, #F5F0E6 60%, #EAE0CE 100%); }
+  body.bg-transparent { background: transparent; }
+
+  .stage {
+    position: relative; width: 1080px; height: 1920px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 260px 120px 340px 120px; text-align: center;
+  }
+  body.bg-dark .stage {
+    background: radial-gradient(circle at 50% 46%, #282521 0%, #1B1A18 66%, #141311 100%);
+  }
+
+  .enso-svg { width: 280px; height: 280px; margin-bottom: 62px; overflow: visible; }
+
+  .quote {
+    font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 94px;
+    line-height: 1.08; letter-spacing: -0.015em; color: #F5F0E6;
+    opacity: 0; transform: translateY(18px);
+  }
+  body.bg-paper .quote { color: #1B1A18; }
+  .quote em { font-style: italic; color: #E2956B; }
+  body.bg-paper .quote em { color: #C96F4B; }
+
+  .brand-name {
+    position: absolute; bottom: 340px;
+    font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 36px;
+    letter-spacing: 0.12em; color: rgba(245, 240, 230, 0.65);
+    opacity: 0;
+  }
+  body.bg-paper .brand-name { color: rgba(27, 26, 24, 0.55); }
+</style>
+</head>
+<body class="bg-dark">
+<div class="stage">
+  <svg class="enso-svg" viewBox="0 0 280 280">
+    <defs>
+      <radialGradient id="ensoGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#C96F4B" stop-opacity="0.18"/>
+        <stop offset="70%" stop-color="#C96F4B" stop-opacity="0.03"/>
+        <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <circle id="glow" cx="140" cy="140" r="110" fill="url(#ensoGlow)" opacity="0"/>
+    <!-- Expressive hand-drawn Japanese Enso stroke -->
+    <path id="ensoOuter" d="M 182 36 C 238 58, 262 124, 242 184 C 222 244, 156 268, 96 248 C 36 228, 12 162, 34 102 C 52 54, 100 28, 146 32"
+          fill="none" stroke="#C96F4B" stroke-width="6.5" stroke-linecap="round"/>
+    <path id="ensoInner" d="M 178 46 C 228 66, 250 124, 232 178 C 214 232, 156 254, 102 236 C 50 218, 28 162, 46 108"
+          fill="none" stroke="#E2956B" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  </svg>
+
+  <div class="quote" id="quote">Compassion<br><em>to yourself</em></div>
+  <div class="brand-name" id="brandName">Return to Self</div>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const bg = params.get('bg') || 'dark';
+document.body.className = `bg-${bg}`;
+if (params.get('quote')) document.getElementById('quote').innerHTML = params.get('quote');
+if (params.get('brand') !== null) {
+  const b = params.get('brand');
+  document.getElementById('brandName').textContent = b;
+  if (!b) document.getElementById('brandName').style.display = 'none';
+}
+
+const ensoOuter = document.getElementById('ensoOuter');
+const ensoInner = document.getElementById('ensoInner');
+const OL = ensoOuter.getTotalLength();
+const IL = ensoInner.getTotalLength();
+ensoOuter.style.strokeDasharray = OL;
+ensoOuter.style.strokeDashoffset = OL;
+ensoInner.style.strokeDasharray = IL;
+ensoInner.style.strokeDashoffset = IL;
+
+const glow = document.getElementById('glow');
+const quote = document.getElementById('quote');
+const brandName = document.getElementById('brandName');
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+
+window.DURATION = 5.0;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const fadeOut = t > 4.3 ? (1 - easeOut((t - 4.3) / 0.7)) : 1.0;
+
+  const a1 = easeOut((t - 0.15) / 1.65);
+  ensoOuter.style.strokeDashoffset = (OL * (1 - a1)).toFixed(2);
+  ensoOuter.style.opacity = fadeOut.toFixed(3);
+
+  const a2 = easeOut((t - 0.35) / 1.55);
+  ensoInner.style.strokeDashoffset = (IL * (1 - a2)).toFixed(2);
+  ensoInner.style.opacity = (0.5 * fadeOut).toFixed(3);
+
+  const breath = 0.5 + 0.5 * Math.sin(t * 1.8);
+  glow.setAttribute('opacity', (easeOut((t - 0.8) / 1.2) * fadeOut).toFixed(3));
+  glow.setAttribute('r', (100 + 24 * breath).toFixed(2));
+
+  const qP = easeOut((t - 0.95) / 0.95);
+  quote.style.opacity = (qP * fadeOut).toFixed(3);
+  quote.style.transform = `translateY(${((1 - qP) * 18).toFixed(2)}px)`;
+
+  const bP = easeOut((t - 1.85) / 0.9);
+  brandName.style.opacity = (bP * fadeOut).toFixed(3);
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

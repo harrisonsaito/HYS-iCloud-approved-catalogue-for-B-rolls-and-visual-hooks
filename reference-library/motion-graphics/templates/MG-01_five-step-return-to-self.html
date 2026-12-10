@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-01 Five Steps — Minimal Visual Progression</title>
+<style>
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: normal; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Italic-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: italic; }
+  @font-face { font-family: 'Nunito'; src: url('../../brand/fonts/Nunito-Variable.ttf') format('truetype'); font-weight: 400 800; font-style: normal; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F5F0E6; }
+
+  .stage {
+    position: relative; width: 1080px; height: 1920px;
+    background: radial-gradient(circle at 50% 44%, #FAF7F0 0%, #F5F0E6 62%, #EAE0CE 100%);
+  }
+  .grain {
+    position: absolute; inset: 0; pointer-events: none; opacity: 0.055; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  svg.art { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="grain"></div>
+  <svg class="art" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#C96F4B" stop-opacity="0.34"/>
+        <stop offset="65%" stop-color="#C96F4B" stop-opacity="0.08"/>
+        <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="sageFinal" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#5E6F5E" stop-opacity="0.28"/>
+        <stop offset="65%" stop-color="#5E6F5E" stop-opacity="0.06"/>
+        <stop offset="100%" stop-color="#5E6F5E" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+
+    <!-- Gentle vertical ink path with slight organic curve -->
+    <path id="spineBg" d="M 390 420 C 378 650, 404 920, 390 1160 C 380 1320, 392 1420, 390 1500"
+          fill="none" stroke="rgba(181,156,127,0.34)" stroke-width="2.5" stroke-linecap="round"/>
+    <path id="spineFg" d="M 390 420 C 378 650, 404 920, 390 1160 C 380 1320, 392 1420, 390 1500"
+          fill="none" stroke="#C96F4B" stroke-width="3.6" stroke-linecap="round"/>
+
+    <!-- Travelling breath orb gliding along the spine -->
+    <circle id="orbGlow" cx="390" cy="420" r="56" fill="url(#nodeGlow)" opacity="0"/>
+    <circle id="orbCore" cx="390" cy="420" r="10" fill="#C96F4B" opacity="0"/>
+
+    <!-- Grounded sage breath aura on step 5 -->
+    <circle id="finalAura" cx="390" cy="1500" r="90" fill="url(#sageFinal)" opacity="0"/>
+
+    <g id="nodesLayer"></g>
+  </svg>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const words = (params.get('words') || 'Pause,Recognise,Separate,Return,Choose').split(',').map(s => s.trim());
+const focusStep = params.get('focus') ? parseInt(params.get('focus'), 10) - 1 : -1;
+
+const spineFg = document.getElementById('spineFg');
+const SL = spineFg.getTotalLength();
+spineFg.style.strokeDasharray = SL;
+spineFg.style.strokeDashoffset = SL;
+
+const nodesLayer = document.getElementById('nodesLayer');
+const fracs = [0.0, 0.25, 0.5, 0.75, 1.0];
+const pts = fracs.map(f => spineFg.getPointAtLength(SL * f));
+
+pts.forEach((pt, i) => {
+  const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  g.setAttribute('id', `step-${i}`);
+  g.innerHTML = `
+    <circle id="ripple-${i}" cx="${pt.x}" cy="${pt.y}" r="18" fill="none" stroke="#C96F4B" stroke-width="1.8" opacity="0"/>
+    <circle id="ring-${i}" cx="${pt.x}" cy="${pt.y}" r="14" fill="#FAF7F0" stroke="#B59C7F" stroke-width="2.6"/>
+    <circle id="dot-${i}" cx="${pt.x}" cy="${pt.y}" r="5.5" fill="#C96F4B" opacity="0"/>
+    <text id="num-${i}" x="${pt.x - 52}" y="${pt.y + 8}" text-anchor="end" fill="#B59C7F"
+          font-family="Nunito" font-size="22" font-weight="700" letter-spacing="3" opacity="0">0${i+1}</text>
+    <text id="lbl-${i}" x="${pt.x + 62}" y="${pt.y + 20}" fill="#1B1A18"
+          font-family="Cormorant Garamond" font-size="74" font-weight="500" letter-spacing="-0.5" opacity="0">${words[i] || ''}</text>
+  `;
+  nodesLayer.appendChild(g);
+});
+
+const orbGlow = document.getElementById('orbGlow');
+const orbCore = document.getElementById('orbCore');
+const finalAura = document.getElementById('finalAura');
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeInOut = t => { t = clamp(t); return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2)/2; };
+
+window.DURATION = 9.0;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const travel = easeInOut((t - 0.4) / 6.8);
+  spineFg.style.strokeDashoffset = (SL * (1 - travel)).toFixed(2);
+
+  const curPt = spineFg.getPointAtLength(SL * travel);
+  const orbAlpha = easeOut(t / 0.5);
+  const breath = 0.5 + 0.5 * Math.sin(t * 2.2);
+  orbGlow.setAttribute('cx', curPt.x); orbGlow.setAttribute('cy', curPt.y);
+  orbGlow.setAttribute('r', (44 + 22 * breath).toFixed(2));
+  orbGlow.setAttribute('opacity', (orbAlpha * 0.95).toFixed(3));
+  orbCore.setAttribute('cx', curPt.x); orbCore.setAttribute('cy', curPt.y);
+  orbCore.setAttribute('opacity', orbAlpha.toFixed(3));
+
+  pts.forEach((pt, i) => {
+    const reachT = 0.4 + fracs[i] * 6.8;
+    const p = easeOut((t - reachT) / 0.85);
+    const dim = (focusStep >= 0 && focusStep !== i) ? 0.25 : 1.0;
+
+    const rip = clamp((t - reachT) / 1.4);
+    const ripple = document.getElementById(`ripple-${i}`);
+    ripple.setAttribute('r', (14 + 54 * easeOut(rip)).toFixed(2));
+    ripple.setAttribute('opacity', (rip > 0 && rip < 1 ? (1 - rip) * 0.55 * dim : 0).toFixed(3));
+
+    const ring = document.getElementById(`ring-${i}`);
+    const dot = document.getElementById(`dot-${i}`);
+    const num = document.getElementById(`num-${i}`);
+    const lbl = document.getElementById(`lbl-${i}`);
+
+    const isLast = (i === 4 && t > 7.2);
+    ring.setAttribute('stroke', isLast ? '#5E6F5E' : (p > 0.1 ? '#C96F4B' : '#B59C7F'));
+    dot.setAttribute('fill', isLast ? '#5E6F5E' : '#C96F4B');
+    dot.setAttribute('opacity', (p * dim).toFixed(3));
+    num.setAttribute('fill', isLast ? '#5E6F5E' : '#C96F4B');
+    num.setAttribute('opacity', (p * 0.85 * dim).toFixed(3));
+
+    lbl.setAttribute('opacity', (p * dim).toFixed(3));
+    lbl.setAttribute('transform', `translate(0, ${((1 - p) * 16).toFixed(2)})`);
+    lbl.setAttribute('fill', isLast ? '#3D4B3D' : '#1B1A18');
+  });
+
+  const fP = easeOut((t - 7.1) / 1.5);
+  finalAura.setAttribute('opacity', (fP * 0.9).toFixed(3));
+  finalAura.setAttribute('r', (70 + 85 * fP + 14 * breath).toFixed(2));
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

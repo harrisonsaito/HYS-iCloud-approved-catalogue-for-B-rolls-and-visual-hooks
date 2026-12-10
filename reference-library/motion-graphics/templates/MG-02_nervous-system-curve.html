@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-02 Nervous System Shift — Visual Storytelling</title>
+<style>
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: normal; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Italic-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F5F0E6; }
+
+  .stage {
+    position: relative; width: 1080px; height: 1920px;
+    background: radial-gradient(circle at 50% 48%, #FAF7F0 0%, #F5F0E6 62%, #EAE0CE 100%);
+  }
+  .grain {
+    position: absolute; inset: 0; pointer-events: none; opacity: 0.055; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  svg.art { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="grain"></div>
+  <svg class="art" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="pauseAura" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#C96F4B" stop-opacity="0.22"/>
+        <stop offset="65%" stop-color="#C96F4B" stop-opacity="0.06"/>
+        <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="calmAura" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#5E6F5E" stop-opacity="0.26"/>
+        <stop offset="65%" stop-color="#5E6F5E" stop-opacity="0.06"/>
+        <stop offset="100%" stop-color="#5E6F5E" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+
+    <!-- Whisper-light horizon baseline -->
+    <line x1="90" y1="1040" x2="990" y2="1040" stroke="rgba(94,111,94,0.22)" stroke-width="1.5" stroke-dasharray="4 10"/>
+
+    <!-- Expanding breath circle at The Pause -->
+    <circle id="pauseFill" cx="540" cy="820" r="60" fill="url(#pauseAura)" opacity="0"/>
+    <circle id="pauseRing1" cx="540" cy="820" r="40" fill="none" stroke="rgba(201,111,75,0.45)" stroke-width="1.8" opacity="0"/>
+    <circle id="pauseRing2" cx="540" cy="820" r="40" fill="none" stroke="rgba(94,111,94,0.35)" stroke-width="1.5" opacity="0"/>
+
+    <!-- Wave 1: Tight reactive spikes (terracotta) -->
+    <path id="waveTension"
+          d="M 90 1030 C 132 1020, 154 780, 190 735 C 218 700, 240 940, 272 670 C 298 485, 330 890, 366 635 C 396 470, 434 865, 470 695 C 494 590, 514 805, 540 820"
+          fill="none" stroke="#C96F4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Wave 2: Long gentle exhale softening into grounded horizon (eucalyptus sage) -->
+    <path id="waveCalm"
+          d="M 540 820 C 594 832, 626 985, 696 1030 C 760 1072, 834 1024, 902 1038 C 942 1046, 970 1038, 995 1040"
+          fill="none" stroke="#5E6F5E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Living glowing point moving through the nervous system -->
+    <circle id="leadHalo" cx="90" cy="1030" r="34" fill="url(#pauseAura)" opacity="0"/>
+    <circle id="leadDot" cx="90" cy="1030" r="10" fill="#C96F4B" stroke="#FAF7F0" stroke-width="3" opacity="0"/>
+
+    <!-- Minimal single-word anchors (omit all via ?labels=none) -->
+    <g id="labelsGroup">
+      <text id="lblLeft" x="280" y="1175" text-anchor="middle" fill="#C96F4B"
+            font-family="Cormorant Garamond" font-style="italic" font-size="56" font-weight="500" opacity="0">Reactivity</text>
+      <text id="lblMid" x="540" y="555" text-anchor="middle" fill="#1B1A18"
+            font-family="Cormorant Garamond" font-size="68" font-weight="500" opacity="0">Pause</text>
+      <text id="lblRight" x="815" y="1175" text-anchor="middle" fill="#5E6F5E"
+            font-family="Cormorant Garamond" font-style="italic" font-size="56" font-weight="500" opacity="0">Grounded</text>
+    </g>
+  </svg>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+if (params.get('labels') === 'none') document.getElementById('labelsGroup').style.display = 'none';
+if (params.get('left')) document.getElementById('lblLeft').textContent = params.get('left');
+if (params.get('mid')) document.getElementById('lblMid').textContent = params.get('mid');
+if (params.get('right')) document.getElementById('lblRight').textContent = params.get('right');
+
+const w1 = document.getElementById('waveTension');
+const w2 = document.getElementById('waveCalm');
+const L1 = w1.getTotalLength();
+const L2 = w2.getTotalLength();
+w1.style.strokeDasharray = L1;
+w2.style.strokeDasharray = L2;
+
+const pauseFill = document.getElementById('pauseFill');
+const pauseRing1 = document.getElementById('pauseRing1');
+const pauseRing2 = document.getElementById('pauseRing2');
+const leadHalo = document.getElementById('leadHalo');
+const leadDot = document.getElementById('leadDot');
+const lblLeft = document.getElementById('lblLeft');
+const lblMid = document.getElementById('lblMid');
+const lblRight = document.getElementById('lblRight');
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeInOut = t => { t = clamp(t); return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2)/2; };
+
+window.DURATION = 8.0;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const d1 = easeInOut((t - 0.3) / 2.4);
+  w1.style.strokeDashoffset = (L1 * (1 - d1)).toFixed(2);
+
+  const pHold = easeOut((t - 2.65) / 1.25);
+  const breath = 0.5 + 0.5 * Math.sin((t - 2.7) * 2.1);
+  pauseFill.setAttribute('opacity', (pHold * 0.95).toFixed(3));
+  pauseFill.setAttribute('r', (40 + 135 * pHold + 14 * breath).toFixed(2));
+  pauseRing1.setAttribute('opacity', (pHold * (1 - 0.35 * clamp((t - 4.2)/2)) * 0.7).toFixed(3));
+  pauseRing1.setAttribute('r', (32 + 115 * pHold).toFixed(2));
+  pauseRing2.setAttribute('opacity', (easeOut((t - 3.2) / 1.2) * 0.55).toFixed(3));
+  pauseRing2.setAttribute('r', (32 + 175 * easeOut((t - 3.2) / 1.5)).toFixed(2));
+
+  const d2 = easeInOut((t - 3.6) / 2.8);
+  w2.style.strokeDashoffset = (L2 * (1 - d2)).toFixed(2);
+
+  if (t >= 0.3 && t <= 3.6) {
+    const pt = w1.getPointAtLength(L1 * d1);
+    leadDot.setAttribute('cx', pt.x); leadDot.setAttribute('cy', pt.y);
+    leadDot.setAttribute('fill', '#C96F4B'); leadDot.setAttribute('opacity', '1');
+    leadHalo.setAttribute('cx', pt.x); leadHalo.setAttribute('cy', pt.y);
+    leadHalo.setAttribute('fill', 'url(#pauseAura)'); leadHalo.setAttribute('opacity', '0.9');
+  } else if (t > 3.6) {
+    const pt = w2.getPointAtLength(L2 * d2);
+    leadDot.setAttribute('cx', pt.x); leadDot.setAttribute('cy', pt.y);
+    leadDot.setAttribute('fill', '#5E6F5E'); leadDot.setAttribute('opacity', '1');
+    leadHalo.setAttribute('cx', pt.x); leadHalo.setAttribute('cy', pt.y);
+    leadHalo.setAttribute('fill', 'url(#calmAura)');
+    leadHalo.setAttribute('r', (38 + 18 * breath).toFixed(2));
+    leadHalo.setAttribute('opacity', '0.95');
+  } else {
+    leadDot.setAttribute('opacity', '0'); leadHalo.setAttribute('opacity', '0');
+  }
+
+  lblLeft.setAttribute('opacity', (easeOut((t - 0.9) / 0.8) * 0.88).toFixed(3));
+  lblMid.setAttribute('opacity', easeOut((t - 2.75) / 0.8).toFixed(3));
+  lblRight.setAttribute('opacity', easeOut((t - 4.8) / 0.9).toFixed(3));
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

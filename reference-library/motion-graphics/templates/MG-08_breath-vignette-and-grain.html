@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-08 Somatic Breath Pacer — Pure Visual Geometry</title>
+<style>
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Italic-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  body.preview-bg { background: radial-gradient(circle at 50% 48%, #2E2B26 0%, #1B1A18 100%); }
+
+  .vignette {
+    position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(circle at 50% 48%, rgba(27,26,24,0) 40%, rgba(18,16,14,0.54) 100%);
+  }
+
+  .pacer-wrap {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+
+  .ring-svg { width: 580px; height: 580px; overflow: visible; }
+
+  /* Optional whisper word only if ?cue=word is passed; pure geometry by default */
+  .cue-word {
+    margin-top: 22px; font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-size: 52px; font-weight: 400; color: rgba(250, 247, 242, 0.88);
+    text-shadow: 0 3px 16px rgba(15, 13, 11, 0.72);
+    display: none;
+  }
+</style>
+</head>
+<body>
+<div class="vignette" id="vignette"></div>
+<div class="pacer-wrap" id="pacer">
+  <svg class="ring-svg" viewBox="0 0 580 580">
+    <defs>
+      <radialGradient id="breathCore" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.22"/>
+        <stop offset="45%" stop-color="#E2956B" stop-opacity="0.18"/>
+        <stop offset="78%" stop-color="#C96F4B" stop-opacity="0.06"/>
+        <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <!-- Delicate outer breath boundary -->
+    <circle cx="290" cy="290" r="236" fill="none" stroke="rgba(245,240,230,0.12)" stroke-width="1.2"/>
+    <!-- Expanding luminous breath core -->
+    <circle id="glow" cx="290" cy="290" r="140" fill="url(#breathCore)"/>
+    <!-- Three staggered concentric ripples that expand on inhale and settle gently on exhale -->
+    <circle id="ring3" cx="290" cy="290" r="140" fill="none" stroke="rgba(226,149,107,0.34)" stroke-width="1.5"/>
+    <circle id="ring2" cx="290" cy="290" r="115" fill="none" stroke="rgba(245,240,230,0.68)" stroke-width="2.2"/>
+    <circle id="ring1" cx="290" cy="290" r="82" fill="none" stroke="rgba(226,149,107,0.72)" stroke-width="1.8"/>
+    <circle id="centerDot" cx="290" cy="290" r="5" fill="#FAF7F2" opacity="0.75"/>
+  </svg>
+  <div class="cue-word" id="cueWord">Inhale</div>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+if (params.get('bg') !== 'transparent') document.body.classList.add('preview-bg');
+const showWord = params.get('cue') === 'word';
+const cueWord = document.getElementById('cueWord');
+if (showWord) cueWord.style.display = 'block';
+
+const smoothstep = x => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
+
+const glow = document.getElementById('glow');
+const ring1 = document.getElementById('ring1');
+const ring2 = document.getElementById('ring2');
+const ring3 = document.getElementById('ring3');
+const centerDot = document.getElementById('centerDot');
+const vignette = document.getElementById('vignette');
+const pacer = document.getElementById('pacer');
+
+// True somatic 4s inhale + 6s longer exhale = 10.0s loop
+window.DURATION = 10.0;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+function breathAt(sec) {
+  const c = ((sec % 10.0) + 10.0) % 10.0;
+  return c < 4.0 ? smoothstep(c / 4.0) : (1.0 - smoothstep((c - 4.0) / 6.0));
+}
+
+window.renderAt = function(t) {
+  const b0 = breathAt(t);
+  const bLag1 = breathAt(t - 0.22);
+  const bLag2 = breathAt(t - 0.48);
+
+  ring1.setAttribute('r', (62 + 84 * b0).toFixed(2));
+  ring2.setAttribute('r', (96 + 114 * bLag1).toFixed(2));
+  ring3.setAttribute('r', (126 + 132 * bLag2).toFixed(2));
+  glow.setAttribute('r', (120 + 145 * b0).toFixed(2));
+  centerDot.setAttribute('r', (4 + 3.5 * b0).toFixed(2));
+
+  if (showWord) {
+    const c = t % 10.0;
+    cueWord.textContent = c < 4.0 ? 'Inhale' : 'Exhale';
+    const fadeEdge = c < 4.0 ? Math.sin((c / 4.0) * Math.PI) : Math.sin(((c - 4.0) / 6.0) * Math.PI);
+    cueWord.style.opacity = (0.35 + 0.65 * fadeEdge).toFixed(3);
+  }
+
+  let env = 1.0;
+  if (t < 0.65) env = smoothstep(t / 0.65);
+  else if (t > 9.3) env = 1.0 - smoothstep((t - 9.3) / 0.7);
+
+  pacer.style.opacity = env.toFixed(3);
+  vignette.style.opacity = ((0.5 + 0.28 * (1 - b0)) * env).toFixed(3);
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "brand": {
+    "name": "Return to Self",
+    "founder": "Harrison Saito",
+    "slogan": "Compassion. Clarity. Courage.",
+    "positioning": "Grounded somatic, emotional, and relational private coaching for capable adults (women and men) navigating perfectionism, inherited family patterns, father/caregiving wounds, anger, and self-trust.",
+    "excluded_tropes": [
+      "opaque black subtitle boxes",
+      "neon or harsh red/yellow clickbait highlights",
+      "aggressive gym/hustle motivational styling",
+      "generic woo-woo spirituality or full-moon event clichés",
+      "AI-generated human faces or fabricated family photographs"
+    ]
+  },
+  "palette": {
+    "paper_cream": "#F5F0E6",
+    "paper_warm": "#EDE5D6",
+    "ink_deep": "#1B1A18",
+    "ink_soft": "#3D3A35",
+    "ink_muted": "#726C63",
+    "terracotta": "#C96F4B",
+    "terracotta_soft": "#D98A68",
+    "ochre_amber": "#D89B5C",
+    "eucalyptus_sage": "#5E6F5E",
+    "shoji_wood": "#B59C7F",
+    "scrim_dark": "rgba(22, 20, 18, 0.56)",
+    "scrim_soft": "rgba(22, 20, 18, 0.34)",
+    "caption_white": "#FAF7F2",
+    "caption_emphasis": "#E2956B"
+  },
+  "typography": {
+    "editorial_serif": {
+      "family": "Cormorant Garamond",
+      "fallback": "Lora, Georgia, serif",
+      "local_file": "../brand/fonts/CormorantGaramond-Variable.ttf",
+      "italic_file": "../brand/fonts/CormorantGaramond-Italic-Variable.ttf",
+      "use_for": ["opening top hooks", "step chapter titles", "closing reflection cards", "thumbnail headlines"],
+      "weights": { "regular": 500, "semibold": 600, "bold": 700 },
+      "letter_spacing": "-0.01em",
+      "line_height": 1.12
+    },
+    "body_serif": {
+      "family": "Lora",
+      "local_file": "../brand/fonts/Lora-Variable.ttf",
+      "use_for": ["archival captions", "secondary reflection notes", "diagram sublabels"]
+    },
+    "captions_sans": {
+      "family": "Nunito",
+      "fallback": "sans-serif",
+      "local_file": "../brand/fonts/Nunito-Variable.ttf",
+      "use_for": ["spoken karaoke subtitles", "micro badges", "diagram annotations"],
+      "weights": { "semibold": 600, "bold": 700, "extrabold": 800 },
+      "caption_size_9x16_px": 54,
+      "caption_size_16x9_px": 46,
+      "words_per_beat": "2 to 4 words",
+      "no_opaque_box": true,
+      "text_shadow": "0 3px 14px rgba(18, 16, 14, 0.62), 0 1px 3px rgba(18, 16, 14, 0.78)"
+    }
+  },
+  "safe_zones": {
+    "portrait_9x16": {
+      "width": 1080,
+      "height": 1920,
+      "top_safe_px": 220,
+      "bottom_safe_px": 360,
+      "left_safe_px": 80,
+      "right_safe_px": 150,
+      "hook_title_y_range_px": [240, 440],
+      "subtitle_neck_chest_y_px": 1340,
+      "subtitle_lower_safe_y_px": 1480
+    },
+    "landscape_16x9": {
+      "width": 1920,
+      "height": 1080,
+      "top_safe_px": 80,
+      "bottom_safe_px": 120,
+      "left_safe_px": 120,
+      "right_safe_px": 120,
+      "subtitle_y_px": 940
+    }
+  },
+  "motion": {
+    "fps": 30,
+    "easing_calm": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "easing_breath": "cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+    "entrance_ms": 650,
+    "exit_ms": 500,
+    "breath_cycle_ms": 10000,
+    "rules": [
+      "Never bounce, shake, or snap aggressively.",
+      "One visual focus per beat.",
+      "Hold readable text long enough for calm speech cadence (minimum 2.2s for 5-word hooks, 3.5s+ for diagram states)."
+    ]
+  },
+  "audio_mixing": {
+    "dialogue_target_lufs": -19.0,
+    "dialogue_true_peak_db": -2.0,
+    "music_bed_target_lufs": -26.0,
+    "music_master_lufs": -16.0,
+    "voice_pocket_eq_hz": [350, 3200],
+    "duck_under_speech_db": -3.0,
+    "fade_in_s": 0.8,
+    "fade_out_s": 3.0
+  }
+}

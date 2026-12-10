@@ -1,0 +1,1093 @@
+{
+  "schema_version": "1.1.0",
+  "generated_at_utc": "2026-12-10T05:11:46Z",
+  "brand": "Return to Self \u2014 Harrison Saito",
+  "slogan": "Compassion. Clarity. Courage.",
+  "summary": {
+    "music_tracks": 10,
+    "music_files_total": 20,
+    "broll_concepts": 10,
+    "broll_files_total": 20,
+    "motion_graphics_templates": 8,
+    "motion_graphics_alpha_overlays": 5,
+    "brand_tokens": "brand/brand-tokens.json",
+    "subtitle_preset": "motion-graphics/subtitles/return-to-self-9x16.ass",
+    "renderer_cli": "motion-graphics/render_template.py",
+    "ai_handover_guide": "AGENTS.md"
+  },
+  "music": [
+    {
+      "id": "MUS-01",
+      "title": "Rain on the Engawa",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Slow swell -> fragile stillness -> warm resolution",
+      "best_for": "grief, caregiving, quiet exhaustion, holding space",
+      "instrumentation": "Solo warm felt piano + gentle distant shakuhachi breath + soft rain-like spatial decay",
+      "tags": [
+        "women",
+        "men",
+        "caregiving",
+        "grief",
+        "stillness"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-01_rain-on-the-engawa_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256_16": "d3a302c027944534",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-01_rain-on-the-engawa_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "d3a302c027944534a7816b2cbc97ae4ac309539f203f29f8d6dc585f47da5250"
+      },
+      "master": {
+        "path": "music/masters/MUS-01_rain-on-the-engawa_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256_16": "6bb6f63ffc09030f",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-01_rain-on-the-engawa_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "6bb6f63ffc09030f7aff0a3e9cca327cc1dfaf51377f6644de3b2af40ca30765"
+      }
+    },
+    {
+      "id": "MUS-02",
+      "title": "Weight Carried",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Heavy grounded opening -> empathetic lift -> tender release",
+      "best_for": "father wounds, inherited family patterns, silent endurance",
+      "instrumentation": "Low warm cello drone + sparse felt piano + subtle Japanese bamboo/wood resonance",
+      "tags": [
+        "men",
+        "women",
+        "father-wounds",
+        "family-patterns",
+        "compassion"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-02_weight-carried_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256_16": "7a2c62ecbd14da1c",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-02_weight-carried_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "7a2c62ecbd14da1c36416cadb929b1e3538e7a1b9ef988320b60f728fa91abac"
+      },
+      "master": {
+        "path": "music/masters/MUS-02_weight-carried_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256_16": "2a5628fe278fbe40",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-02_weight-carried_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "2a5628fe278fbe405e302a311fcfa3fa3eb1ab7fbc3f3e98a154012fcf0f0920"
+      }
+    },
+    {
+      "id": "MUS-03",
+      "title": "Exhale and Return",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Restless pulse -> clear pause -> steady grounded exhale",
+      "best_for": "5-step Return to Self somatic method, nervous system settling",
+      "instrumentation": "Minimalist arpeggiated koto & felt piano with warm breath-paced 60 BPM pulse",
+      "tags": [
+        "women",
+        "men",
+        "somatic",
+        "five-step-method",
+        "regulation"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-03_exhale-and-return_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256_16": "25d04839097c670a",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-03_exhale-and-return_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "25d04839097c670af40ba1429eaaffbfa6e9d7428092fd3718132a26c9016d50"
+      },
+      "master": {
+        "path": "music/masters/MUS-03_exhale-and-return_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256_16": "805b7514d556ec02",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-03_exhale-and-return_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "805b7514d556ec021e5e00c6bfa86c565a259aabd84b1878e838680c659b4857"
+      }
+    },
+    {
+      "id": "MUS-04",
+      "title": "Hand on Chest",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Vulnerable intimacy -> warm embrace -> settled reassurance",
+      "best_for": "self-compassion, inner safety, reparenting, perfectionism fatigue",
+      "instrumentation": "Intimate close-mic felt piano + delicate koto harmonics + soft warm pad",
+      "tags": [
+        "women",
+        "men",
+        "self-compassion",
+        "reparenting",
+        "perfectionism"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-04_hand-on-chest_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256_16": "7eca87fc761c416a",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-04_hand-on-chest_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "7eca87fc761c416a8e386428a8d0fa0bc349ac6c5d56915efef47503d981f997"
+      },
+      "master": {
+        "path": "music/masters/MUS-04_hand-on-chest_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256_16": "cb5590ec734685b5",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-04_hand-on-chest_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "cb5590ec734685b55b5b31813f4db0f3baa5dfbcff58a0f9855f3bf2f942b0b4"
+      }
+    },
+    {
+      "id": "MUS-05",
+      "title": "Beneath the Anger",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Braced tension -> deliberate pause -> composed groundedness",
+      "best_for": "anger, conflict, emotional regulation, calm boundaries",
+      "instrumentation": "Muted rhythmic low wooden pulse + tense bowed cello softening into warm major seventh chords",
+      "tags": [
+        "men",
+        "women",
+        "anger",
+        "boundaries",
+        "conflict"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-05_beneath-the-anger_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256_16": "a45a2a2c17f101e2",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-05_beneath-the-anger_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "a45a2a2c17f101e227ab21520d5802b2b7f5be9ae3139004e0c33f071bdf2510"
+      },
+      "master": {
+        "path": "music/masters/MUS-05_beneath-the-anger_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256_16": "afbc766e35b10688",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-05_beneath-the-anger_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "afbc766e35b1068887df97614f0c4233822a72c6728e69c5e768cc8eca64c389"
+      }
+    },
+    {
+      "id": "MUS-06",
+      "title": "After the Shift",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Gentle exhale -> warm sunbreak -> unhurried clarity",
+      "best_for": "emotional release, quiet relief, lightness after breakthrough",
+      "instrumentation": "Warm acoustic guitar/koto hybrid + airy shakuhachi accents + open piano voicings",
+      "tags": [
+        "women",
+        "men",
+        "relief",
+        "breakthrough",
+        "hope"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-06_after-the-shift_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256_16": "8c9ac9f313dcebb9",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-06_after-the-shift_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "8c9ac9f313dcebb9bc3c754e81beba6af78ada25394e8ce1b471a72555135749"
+      },
+      "master": {
+        "path": "music/masters/MUS-06_after-the-shift_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256_16": "173fb6bb6124f0b9",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-06_after-the-shift_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "173fb6bb6124f0b9458fb28d72e33e4c1db80984f00d4b9e257df1105cfee787"
+      }
+    },
+    {
+      "id": "MUS-07",
+      "title": "Room to Play",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Curious light groove -> warm smile -> relaxed openness",
+      "best_for": "loosening perfectionism, presence, lightness, unhurried joy",
+      "instrumentation": "Playful delicate plucked koto + warm upright piano + light organic brushwork",
+      "tags": [
+        "women",
+        "men",
+        "perfectionism",
+        "playfulness",
+        "presence"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-07_room-to-play_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256_16": "5ab8d2c30075827c",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-07_room-to-play_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "5ab8d2c30075827c5591a637f386d2b70ad028be992e3df51b7e92ea3e445491"
+      },
+      "master": {
+        "path": "music/masters/MUS-07_room-to-play_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256_16": "90173ffcfa88a4c6",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-07_room-to-play_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "90173ffcfa88a4c6e55a2c205de967f7d410e1a026cc7bb22015d8dcc7e13993"
+      }
+    },
+    {
+      "id": "MUS-08",
+      "title": "Quiet Discipline",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Steady anchored pulse -> focused resolve -> calm composure",
+      "best_for": "grounded strength, martial arts composure, self-respect",
+      "instrumentation": "Deep restrained taiko-inspired low pulse + minimalist cello + sparse shakuhachi",
+      "tags": [
+        "men",
+        "women",
+        "strength",
+        "martial-arts",
+        "agency"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-08_quiet-discipline_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256_16": "808203a02a7512d2",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-08_quiet-discipline_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "808203a02a7512d284790118ae1995004f3aacb48dfc707e9b68bec66b0bcad4"
+      },
+      "master": {
+        "path": "music/masters/MUS-08_quiet-discipline_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256_16": "596f080d07c2bf41",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-08_quiet-discipline_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "596f080d07c2bf41813bda7055a6a892ca37207aca958a82c2c45bec82dbfb4c"
+      }
+    },
+    {
+      "id": "MUS-09",
+      "title": "Late Night Noise",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Mental static -> phone-down hush -> deep exhale",
+      "best_for": "burnout, overthinking, sleeplessness, choosing stillness",
+      "instrumentation": "Soft muted nocturnal piano + subtle ambient shimmer resolving into slow warm stillness",
+      "tags": [
+        "women",
+        "men",
+        "burnout",
+        "overthinking",
+        "evening"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-09_late-night-noise_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256_16": "9dea2be9d0134bb0",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-09_late-night-noise_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "9dea2be9d0134bb0fa8e670c3b5d1f5e12a0daf476d7428883a03a5104785558"
+      },
+      "master": {
+        "path": "music/masters/MUS-09_late-night-noise_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256_16": "33d468c3f7ca8771",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-09_late-night-noise_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "33d468c3f7ca87716e0f779a0ef680d75ca3d06b202587eb9197cf1b2986a476"
+      }
+    },
+    {
+      "id": "MUS-10",
+      "title": "Morning Shoji",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Unhurried dawn atmosphere, loop-friendly texture",
+      "best_for": "YouTube long-form ambient bed, meditative reflections, intros/outros",
+      "instrumentation": "Extended 150s Japanese minimalist ambient bed: warm felt piano, sparse koto, airy shakuhachi",
+      "tags": [
+        "youtube-longform",
+        "meditation",
+        "ambient",
+        "women",
+        "men"
+      ],
+      "duration_s": 150.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-10_morning-shoji_voice-bed.mp3",
+        "integrated_lufs": -26.0,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 3.43,
+        "sha256_16": "6591d58986c02e30",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-10_morning-shoji_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "6591d58986c02e30a79c8ec279d41d1c337d300673141b5ec7596e5a57880a69"
+      },
+      "master": {
+        "path": "music/masters/MUS-10_morning-shoji_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 3.43,
+        "sha256_16": "c8fe3e8bd0183c1a",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-10_morning-shoji_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+        "sha256": "c8fe3e8bd0183c1a60f1d030a3db5472a1f3a2a9cb29bcadfcbf0d575de4de63"
+      }
+    }
+  ],
+  "b_roll": [
+    {
+      "id": "BRO-01",
+      "title": "Morning Shoji Light",
+      "description": "Warm golden morning light and soft eucalyptus shadows drifting slowly across a Japanese shoji screen.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "opening-hook",
+        "clarity",
+        "morning",
+        "japanese-heritage",
+        "five-step-method"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-01_morning-shoji-light_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 4.25,
+        "sha256_16": "b5ca34f60d4b8fce",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-01_morning-shoji-light_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "b5ca34f60d4b8fcee368fb18252a50f095d6e0a991e2549b58e0bd0d792df028"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-01_morning-shoji-light_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 4.13,
+        "sha256_16": "6cc4d6cbb71993fa",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-01_morning-shoji-light_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "6cc4d6cbb71993faabb61a3036429a3e7e7ac0ee270f77dbc758129db1182dc3"
+      }
+    },
+    {
+      "id": "BRO-02",
+      "title": "Rain on Eucalyptus Window",
+      "description": "Raindrops trickling down a warm timber window overlooking misty Australian eucalyptus trees.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "grief",
+        "caregiving",
+        "stillness",
+        "reflection",
+        "australian-landscape"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-02_rain-eucalyptus-window_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 3.57,
+        "sha256_16": "827a587ff8434fc5",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-02_rain-eucalyptus-window_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "827a587ff8434fc5a12dbefcc12f46eabe56ded24d513b32ed06211e3ab4dbaa"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-02_rain-eucalyptus-window_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 11.24,
+        "sha256_16": "3ec28b90be06bfd3",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-02_rain-eucalyptus-window_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "3ec28b90be06bfd34c6ecd2edaeea6781f0ab45cf5a829b9e11b1c5c11cd89ee"
+      }
+    },
+    {
+      "id": "BRO-03",
+      "title": "Unclenching Hand on Timber",
+      "description": "Intimate face-free close-up of a tense clenched fist slowly opening into a relaxed palm on raw wood.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "anger",
+        "release",
+        "boundaries",
+        "somatic-shift",
+        "men-and-women"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-03_unclenching-hand-timber_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 3.84,
+        "sha256_16": "512db0b9686d061b",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-03_unclenching-hand-timber_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "512db0b9686d061bf9dcdecc562034681b6c28d29967cc21529e63eb187fb170"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-03_unclenching-hand-timber_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 7.33,
+        "sha256_16": "ebe640b95071922e",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-03_unclenching-hand-timber_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "ebe640b95071922e7e96b0cc006d10b8efc927c1b0a9573decf054e3e0d4369c"
+      }
+    },
+    {
+      "id": "BRO-04",
+      "title": "Warm Tea Steam in Morning Light",
+      "description": "Delicate steam curling slowly from a matte dark ceramic teacup in golden morning side-light.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "self-compassion",
+        "pause",
+        "grounding",
+        "caregiving",
+        "stillness"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-04_warm-tea-steam-morning_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 3.23,
+        "sha256_16": "fd99ae8f6b4c510b",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-04_warm-tea-steam-morning_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "fd99ae8f6b4c510b21cf33bb4e1200155dcfaa4bc22d158e0a944ff92826ab7f"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-04_warm-tea-steam-morning_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 2.83,
+        "sha256_16": "8c3b01903a15149e",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-04_warm-tea-steam-morning_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "8c3b01903a15149e89c99640c80d902d8f7bfa76b2ab59a32b4a55f01b196247"
+      }
+    },
+    {
+      "id": "BRO-05",
+      "title": "Misty Bushland Dawn",
+      "description": "Calm back-view silhouette (zero face) on a wooden veranda overlooking misty Australian hills at dawn.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "perspective",
+        "exhale",
+        "relief",
+        "freedom",
+        "australian-landscape"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-05_misty-bushland-dawn_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 3.7,
+        "sha256_16": "93663a11f06d43d4",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-05_misty-bushland-dawn_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "93663a11f06d43d47ae80cd65179f786b76c9b799a2fbd58eeb53d98d2ed5d1b"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-05_misty-bushland-dawn_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 6.77,
+        "sha256_16": "5dab8002fe00b3ab",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-05_misty-bushland-dawn_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "5dab8002fe00b3abf8062a4951a13b9478de305784fbdf519fd172a0fc746add"
+      }
+    },
+    {
+      "id": "BRO-06",
+      "title": "Golden Ocean Ripples",
+      "description": "Slow-motion calm coastal ocean ripples settling under warm late-afternoon amber light.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "nervous-system",
+        "regulation",
+        "exhale",
+        "burnout",
+        "meditation"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-06_golden-ocean-ripples_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 7.57,
+        "sha256_16": "7ba7aea43cbd96fa",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-06_golden-ocean-ripples_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "7ba7aea43cbd96fa8e31394b00b81ffba738ab30f0834c579c69229726014a67"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-06_golden-ocean-ripples_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 6.51,
+        "sha256_16": "b413f9891a68d455",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-06_golden-ocean-ripples_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "b413f9891a68d4556d986b5b8511286e9a44437ac6510fc9da5115fd62e88fe0"
+      }
+    },
+    {
+      "id": "BRO-07",
+      "title": "Dust Motes in Timber Room",
+      "description": "Diagonal golden sunbeam slanting across a quiet Japanese tatami and pale timber room with sunlit dust motes.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "memory",
+        "family-patterns",
+        "father-wounds",
+        "reflection",
+        "japanese-heritage"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-07_dust-motes-timber-room_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 4.03,
+        "sha256_16": "90f0aa37ee777490",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-07_dust-motes-timber-room_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "90f0aa37ee7774908943eb1cd6d8afb58496c81f99b9eec4b0962c26a34dee90"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-07_dust-motes-timber-room_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 5.86,
+        "sha256_16": "f114e7b8162e50c0",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-07_dust-motes-timber-room_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "f114e7b8162e50c067ba63449be996f137e1b72f07b090d592eefe8fc90468f1"
+      }
+    },
+    {
+      "id": "BRO-08",
+      "title": "Hand on Chest Breath",
+      "description": "Respectful collarbone-to-rib close-up of a woman's hand resting calmly on her chest during a deep grounding exhale.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "somatic",
+        "women-audience",
+        "self-compassion",
+        "reparenting",
+        "five-step-method"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-08_hand-on-chest-breath_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 6.9,
+        "sha256_16": "009ac52bb3d8de74",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-08_hand-on-chest-breath_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "009ac52bb3d8de74aeca5deb8d4612622a765f953ac9200cf84e3e7cef1fe5c5"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-08_hand-on-chest-breath_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 7.07,
+        "sha256_16": "e80f069148756424",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-08_hand-on-chest-breath_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "e80f0691487564246d2a9085cbb409380c0bf2ed63040d0844aaaf8b124c122c"
+      }
+    },
+    {
+      "id": "BRO-09",
+      "title": "Phone Facedown Evening",
+      "description": "Calm hand turning a glowing smartphone face-down on a wooden desk as warm amber lamp light fills the room.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "burnout",
+        "overthinking",
+        "boundaries",
+        "perfectionism",
+        "evening"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-09_phone-facedown-evening_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 5.68,
+        "sha256_16": "40b5822716bf9707",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-09_phone-facedown-evening_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "40b5822716bf970769d6a99b2346d09366350c06190c5443fdf0febe77c0f45e"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-09_phone-facedown-evening_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 7.63,
+        "sha256_16": "1efc3aab8f62d6f5",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-09_phone-facedown-evening_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "1efc3aab8f62d6f50dc01ef223ace1f89c95b198f7c661a8fe34e64f350fac13"
+      }
+    },
+    {
+      "id": "BRO-10",
+      "title": "Dappled Sunlight Leaves",
+      "description": "Warm afternoon breeze moving slowly through backlit eucalyptus and bamboo leaves with soft golden bokeh.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "lightness",
+        "playfulness",
+        "after-the-shift",
+        "ease",
+        "hope"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-10_dappled-sunlight-leaves_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 8.5,
+        "sha256_16": "a91eb15567f5b764",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-10_dappled-sunlight-leaves_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+        "sha256": "a91eb15567f5b7641b12d8549e2ba4740b0ff3bf2dd4df743e40efb4c28390f8"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-10_dappled-sunlight-leaves_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 10.85,
+        "sha256_16": "826cb1064d41b4aa",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-10_dappled-sunlight-leaves_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+        "sha256": "826cb1064d41b4aa7dae88a694788dab4036b2991e9b23bfa016fe7a87354960"
+      }
+    }
+  ],
+  "motion_graphics": [
+    {
+      "id": "MG-01",
+      "title": "Five Steps \u2014 Minimal Ink Progression",
+      "type": "full_frame",
+      "description": "Breathing ink spine with a travelling warmth orb lighting 5 single-word steps (Pause, Recognise, Separate, Return, Choose).",
+      "template_path": "motion-graphics/templates/MG-01_five-step-return-to-self.html",
+      "query_params": [
+        "words (5 comma-separated)",
+        "focus (1..5)"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-01_five-step-return-to-self_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 9.0,
+        "size_mb": 0.98,
+        "sha256_16": "2e9a2e4b77ab7057",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-01_five-step-return-to-self_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "2e9a2e4b77ab70577d320e4c3ee9733051c2663f24348488d9510447cd5ee177"
+      },
+      "alpha_webm": null
+    },
+    {
+      "id": "MG-02",
+      "title": "Nervous System Shift \u2014 Visual Wave",
+      "type": "full_frame",
+      "description": "Minimalist waveform shifting from tight terracotta reactivity through an expanding breath circle into a calm eucalyptus line.",
+      "template_path": "motion-graphics/templates/MG-02_nervous-system-curve.html",
+      "query_params": [
+        "labels (none for pure wave)",
+        "left",
+        "mid",
+        "right"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-02_nervous-system-curve_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 8.0,
+        "size_mb": 0.59,
+        "sha256_16": "1492e5b20fa6e953",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-02_nervous-system-curve_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "1492e5b20fa6e953d7ac10f250dc50be9f36934ef8367530a6584ddba10f4e95"
+      },
+      "alpha_webm": null
+    },
+    {
+      "id": "MG-03",
+      "title": "Somatic Body Sensation \u2014 Pure Visual",
+      "type": "full_frame",
+      "description": "Text-free ink silhouette where warm terracotta tension pulses soften into an expanding sage exhale aura.",
+      "template_path": "motion-graphics/templates/MG-03_somatic-body-map.html",
+      "query_params": [
+        "whisper (optional bottom italic line)"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-03_somatic-body-map_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 8.0,
+        "size_mb": 0.7,
+        "sha256_16": "0ee72635340b0ff0",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-03_somatic-body-map_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "0ee72635340b0ff03df30e396af2b3e04bd57d9f6e78d6f837cb5675e2b1d2ce"
+      },
+      "alpha_webm": null
+    },
+    {
+      "id": "MG-04",
+      "title": "Editorial Hook Top Overlay",
+      "type": "alpha_overlay",
+      "description": "Restrained 2-line Cormorant Garamond hook with soft feathered scrim and subtle terracotta hairline.",
+      "template_path": "motion-graphics/templates/MG-04_editorial-hook-top.html",
+      "query_params": [
+        "bg (transparent)",
+        "line1",
+        "line2"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-04_editorial-hook-top_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 4.5,
+        "size_mb": 0.23,
+        "sha256_16": "00d9cd5552c4db15",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-04_editorial-hook-top_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "00d9cd5552c4db15af161041613db3244c3ed5a81937947ef07fe4f91441f7e1"
+      },
+      "alpha_webm": {
+        "path": "motion-graphics/alpha/MG-04_editorial-hook-top_alpha.webm",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 4.5,
+        "size_mb": 0.87,
+        "sha256_16": "d1741bcaa6432d14",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-04_editorial-hook-top_alpha.webm",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "d1741bcaa6432d142a9f167b46f94be3126fbeff8123b6d49e7cf4c86bb36d3a"
+      }
+    },
+    {
+      "id": "MG-05",
+      "title": "Step Chapter Marker \u2014 Box-Free",
+      "type": "alpha_overlay",
+      "description": "Floating animated ring numeral, thin terracotta hairline, and single editorial word (zero card box).",
+      "template_path": "motion-graphics/templates/MG-05_step-chapter-badge.html",
+      "query_params": [
+        "bg (transparent)",
+        "pos (top|lower)",
+        "num",
+        "title"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-05_step-chapter-badge_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 4.0,
+        "size_mb": 0.09,
+        "sha256_16": "f9d028170b66a2af",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-05_step-chapter-badge_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "f9d028170b66a2af82bb15b2863843fdd21f454f36c1b9932978c2d4d816592c"
+      },
+      "alpha_webm": {
+        "path": "motion-graphics/alpha/MG-05_step-chapter-badge_alpha.webm",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 4.0,
+        "size_mb": 0.07,
+        "sha256_16": "f02e56fc09ccac37",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-05_step-chapter-badge_alpha.webm",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "f02e56fc09ccac378e5dda4149ce1ac0ce177c73ba6409d2b6d29f2300fac6a9"
+      }
+    },
+    {
+      "id": "MG-06",
+      "title": "Archival Photo Frame \u2014 Visual First",
+      "type": "alpha_overlay",
+      "description": "Warm matte archival paper frame with slow Ken Burns drift and organic hand-drawn terracotta focus circle.",
+      "template_path": "motion-graphics/templates/MG-06_archival-photo-frame.html",
+      "query_params": [
+        "bg (transparent)",
+        "img",
+        "caption (optional)",
+        "circle (show|none)"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-06_archival-photo-frame_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 5.5,
+        "size_mb": 0.79,
+        "sha256_16": "6d87554e711e581a",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-06_archival-photo-frame_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "6d87554e711e581a7e0ef65fd6d7100f011ababcb66cbe561ada52933a65c087"
+      },
+      "alpha_webm": {
+        "path": "motion-graphics/alpha/MG-06_archival-photo-frame_alpha.webm",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 5.5,
+        "size_mb": 0.39,
+        "sha256_16": "40f7148a65c36bdd",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-06_archival-photo-frame_alpha.webm",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "40f7148a65c36bdd93b79ca460f0530cac5d2387792615b71f3902d518463445"
+      }
+    },
+    {
+      "id": "MG-07",
+      "title": "Closing Enso Reflection Card",
+      "type": "full_frame_or_alpha",
+      "description": "Hand-drawn Japanese enso brush arc opening above a 2\u20133 word quiet closing statement and Return to Self signature.",
+      "template_path": "motion-graphics/templates/MG-07_closing-reflection-card.html",
+      "query_params": [
+        "bg (dark|paper|transparent)",
+        "quote",
+        "brand"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-07_closing-reflection-card_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 5.0,
+        "size_mb": 0.17,
+        "sha256_16": "a2000efe79b4565f",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-07_closing-reflection-card_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "a2000efe79b4565f51e073f7f5b27fa22185b2d5a3f0c18425f0bfa8771605e1"
+      },
+      "alpha_webm": {
+        "path": "motion-graphics/alpha/MG-07_closing-reflection-card_alpha.webm",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 5.0,
+        "size_mb": 0.15,
+        "sha256_16": "d139e91d18d63dde",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-07_closing-reflection-card_alpha.webm",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "d139e91d18d63dde9b1d8039b2beddc8dae36521d5f14fd921870153ef725c49"
+      }
+    },
+    {
+      "id": "MG-08",
+      "title": "Somatic Breath Rings \u2014 Pure Geometry",
+      "type": "alpha_overlay",
+      "description": "Text-free 10-second loop of staggered concentric light rings synced to a 4s inhale / 6s exhale rhythm.",
+      "template_path": "motion-graphics/templates/MG-08_breath-vignette-and-grain.html",
+      "query_params": [
+        "bg (transparent)",
+        "cue (word for optional Inhale/Exhale whisper)"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-08_breath-vignette-and-grain_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 10.0,
+        "size_mb": 1.11,
+        "sha256_16": "15be37cfaf104a49",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-08_breath-vignette-and-grain_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "15be37cfaf104a49635f0419427071049ee2662839fa2fe52dca91eab4782f37"
+      },
+      "alpha_webm": {
+        "path": "motion-graphics/alpha/MG-08_breath-vignette-and-grain_alpha.webm",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 10.0,
+        "size_mb": 7.68,
+        "sha256_16": "c00a0c9dde32c6fe",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-08_breath-vignette-and-grain_alpha.webm",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+        "sha256": "c00a0c9dde32c6fe066f00497e2093628b0e28bf847b1fe6930d99638193843f"
+      }
+    }
+  ],
+  "repository": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks",
+  "release_tag": "v1.0-return-to-self-library",
+  "release_page_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/tag/v1.0-return-to-self-library",
+  "release_download_base": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/",
+  "download_script": "download_media.sh",
+  "bundles": {
+    "music": {
+      "filename": "return-to-self-music.zip",
+      "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-music.zip",
+      "size_mb": 56.33,
+      "sha256": "1dea45bb06ca98dc091bf6172bbfa40b87bdcf5046005857cde88737bb7d114a",
+      "unpacks_to": [
+        "music/voice-ready/",
+        "music/masters/"
+      ]
+    },
+    "broll_9x16": {
+      "filename": "return-to-self-broll-9x16.zip",
+      "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-9x16.zip",
+      "size_mb": 51.28,
+      "sha256": "ab4c49804b523c001ca238e00eec1e9edc9ec53cae3f8a225c7d1849c5be980a",
+      "unpacks_to": [
+        "b-roll/9x16/"
+      ]
+    },
+    "broll_16x9": {
+      "filename": "return-to-self-broll-16x9.zip",
+      "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-broll-16x9.zip",
+      "size_mb": 70.22,
+      "sha256": "9c1723852973aa735e2c915bcfbf03ac2f105aa93ee5ff4bdb043c995ffec002",
+      "unpacks_to": [
+        "b-roll/16x9/"
+      ]
+    },
+    "motion_graphics": {
+      "filename": "return-to-self-motion-graphics.zip",
+      "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/return-to-self-motion-graphics.zip",
+      "size_mb": 13.83,
+      "sha256": "01aa87be2e36d244a45081f2e96b5cf30fb97ba5c6bee7014434faef62a4c98c",
+      "unpacks_to": [
+        "motion-graphics/previews/",
+        "motion-graphics/alpha/"
+      ]
+    }
+  }
+}
