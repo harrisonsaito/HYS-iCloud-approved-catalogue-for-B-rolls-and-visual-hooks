@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-11 Quiet Question Reflection — Minimal</title>
+<style>
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: normal; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Italic-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: italic; }
+  @font-face { font-family: 'Nunito'; src: url('../../brand/fonts/Nunito-Variable.ttf') format('truetype'); font-weight: 400 700; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  body.bg-dark { background: radial-gradient(circle at 50% 44%, #25221E 0%, #161513 72%); }
+  body.bg-paper { background: #F5F0E6; }
+
+  .scrim {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 46%, rgba(18, 16, 14, 0.56) 0%, rgba(18, 16, 14, 0.24) 52%, rgba(18, 16, 14, 0) 78%);
+    opacity: 0; pointer-events: none;
+  }
+  body.bg-paper .scrim { display: none; }
+
+  .wrap {
+    position: absolute; top: 690px; left: 105px; right: 135px;
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+  }
+
+  .ember-svg { width: 120px; height: 120px; margin-bottom: 18px; overflow: visible; }
+
+  .question {
+    font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500;
+    font-size: 72px; line-height: 1.18; letter-spacing: -0.01em; color: #FAF7F2;
+    text-shadow: 0 4px 26px rgba(12, 10, 8, 0.72);
+  }
+  body.bg-paper .question { color: #1B1A18; text-shadow: none; }
+  .question em { font-style: italic; color: #E89E6F; }
+  body.bg-paper .question em { color: #C96F4B; }
+
+  .word { display: inline-block; opacity: 0; transform: translateY(14px); margin-right: 0.22em; }
+
+  .rule {
+    margin-top: 38px; height: 1.8px; width: 0px;
+    background: linear-gradient(90deg, rgba(226,149,107,0), #E2956B, rgba(226,149,107,0));
+    opacity: 0;
+  }
+
+  .sub {
+    margin-top: 22px; font-family: 'Nunito', sans-serif; font-size: 20px; font-weight: 600;
+    letter-spacing: 0.26em; text-transform: uppercase; color: rgba(250,247,242,0.58);
+    opacity: 0;
+  }
+  body.bg-paper .sub { color: rgba(27,26,24,0.52); }
+</style>
+</head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="wrap">
+  <svg class="ember-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="qEmber" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#FFF5DE" stop-opacity="0.95"/>
+        <stop offset="32%" stop-color="#E89E6F" stop-opacity="0.55"/>
+        <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <circle id="eHalo" cx="60" cy="60" r="24" fill="url(#qEmber)" opacity="0"/>
+    <circle id="eRing" cx="60" cy="60" r="18" fill="none" stroke="#E2956B" stroke-width="1.2" opacity="0"/>
+    <circle id="eDot" cx="60" cy="60" r="5" fill="#F6D5A8" opacity="0"/>
+  </svg>
+
+  <div class="question" id="question"></div>
+  <div class="rule" id="rule"></div>
+  <div class="sub" id="sub"></div>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const bg = params.get('bg') || 'dark';
+if (bg === 'dark') document.body.classList.add('bg-dark');
+if (bg === 'paper') document.body.classList.add('bg-paper');
+
+const qRaw = params.get('q') || 'What are you still carrying<br>that was never <em>yours?</em>';
+const subText = params.get('sub') || '';
+
+const qEl = document.getElementById('question');
+// Split into lines and wrap individual words while preserving <em>
+const wordEls = [];
+qRaw.split(/<br\s*\/?>/i).forEach((line, li) => {
+  if (li > 0) qEl.appendChild(document.createElement('br'));
+  const temp = document.createElement('div');
+  temp.innerHTML = line.trim();
+  function walk(node, inEm) {
+    if (node.nodeType === 3) {
+      node.textContent.split(/\s+/).filter(Boolean).forEach(w => {
+        const span = document.createElement('span');
+        span.className = 'word';
+        if (inEm) {
+          const em = document.createElement('em');
+          em.textContent = w;
+          span.appendChild(em);
+        } else {
+          span.textContent = w;
+        }
+        qEl.appendChild(span);
+        wordEls.push(span);
+      });
+    } else if (node.nodeType === 1) {
+      const emFlag = inEm || node.tagName.toLowerCase() === 'em';
+      Array.from(node.childNodes).forEach(ch => walk(ch, emFlag));
+    }
+  }
+  walk(temp, false);
+});
+
+const subEl = document.getElementById('sub');
+if (subText) subEl.textContent = subText;
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+
+const scrim = document.getElementById('scrim');
+const eHalo = document.getElementById('eHalo');
+const eRing = document.getElementById('eRing');
+const eDot = document.getElementById('eDot');
+const rule = document.getElementById('rule');
+
+window.DURATION = 5.5;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const fadeOut = t > 4.75 ? (1 - easeOut((t - 4.75) / 0.75)) : 1.0;
+
+  scrim.style.opacity = (easeOut(t / 0.6) * fadeOut).toFixed(3);
+
+  const emberIn = easeOut((t - 0.12) / 0.55);
+  const pulse = 0.88 + 0.12 * Math.sin(t * 2.4);
+  eHalo.setAttribute('r', (34 * pulse).toFixed(1));
+  eHalo.setAttribute('opacity', (emberIn * 0.82 * fadeOut).toFixed(3));
+  eDot.setAttribute('opacity', (emberIn * fadeOut).toFixed(3));
+
+  const ringP = clamp((t - 0.25) / 1.5);
+  eRing.setAttribute('r', (10 + easeOut(ringP) * 32).toFixed(1));
+  eRing.setAttribute('opacity', (ringP > 0 && ringP < 1 ? Math.sin(ringP * Math.PI) * 0.45 * fadeOut : 0).toFixed(3));
+
+  wordEls.forEach((el, idx) => {
+    const start = 0.45 + idx * 0.11;
+    const p = easeOut((t - start) / 0.55);
+    el.style.opacity = (p * fadeOut).toFixed(3);
+    el.style.transform = `translateY(${((1 - p) * 14).toFixed(2)}px)`;
+  });
+
+  const ruleStart = 0.45 + wordEls.length * 0.11 + 0.15;
+  const rP = easeOut((t - ruleStart) / 0.7);
+  rule.style.width = `${(rP * 116).toFixed(1)}px`;
+  rule.style.opacity = (rP * fadeOut).toFixed(3);
+
+  if (subText) {
+    subEl.style.opacity = (easeOut((t - ruleStart - 0.2) / 0.65) * fadeOut).toFixed(3);
+  }
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

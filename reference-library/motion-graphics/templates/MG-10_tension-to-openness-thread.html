@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-10 Tension to Openness Thread — Minimal</title>
+<style>
+  @font-face { font-family: 'Lora'; src: url('../../brand/fonts/Lora-Italic-Variable.ttf') format('truetype'); font-weight: 400 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F5F0E6; }
+  body.bg-dark { background: #191816; }
+  body.bg-transparent { background: transparent; }
+
+  svg { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+
+  .whisper {
+    position: absolute; left: 95px; right: 125px; top: 1365px; text-align: center;
+    font-family: 'Lora', serif; font-style: italic; font-size: 38px;
+    color: #5C554D; letter-spacing: 0.015em; opacity: 0;
+  }
+  body.bg-dark .whisper, body.bg-transparent .whisper { color: #EAE2D6; text-shadow: 0 2px 16px rgba(15,13,11,0.7); }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paperLight" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#FDFBF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EDE4D5" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="calmHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5E6F5E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5E6F5E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect id="bgGlow" width="1080" height="1920" fill="url(#paperLight)"/>
+
+  <!-- Subtle breath ring that marks the moment of release -->
+  <circle id="pauseRing" cx="525" cy="910" r="60" fill="none" stroke="#C96F4B" stroke-width="1.6" opacity="0"/>
+  <circle id="softAura" cx="525" cy="910" r="140" fill="url(#calmHalo)" opacity="0"/>
+
+  <!-- The living single thread -->
+  <path id="threadGlow" d="" fill="none" stroke="#C96F4B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.10"/>
+  <path id="threadMain" d="" fill="none" stroke="#C96F4B" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+
+  <!-- Calm grounded bead that appears once the thread settles -->
+  <circle id="centerBead" cx="525" cy="910" r="7" fill="#5E6F5E" opacity="0"/>
+</svg>
+
+<div class="whisper" id="whisper"></div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const bg = params.get('bg') || 'paper';
+if (bg === 'dark') { document.body.classList.add('bg-dark'); document.getElementById('bgGlow').style.display = 'none'; }
+if (bg === 'transparent') { document.body.classList.add('bg-transparent'); document.getElementById('bgGlow').style.display = 'none'; }
+const whisperText = params.get('whisper') || '';
+const whisperEl = document.getElementById('whisper');
+if (whisperText) whisperEl.textContent = whisperText;
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeInOut = t => { const x = clamp(t); return x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x+2, 3)/2; };
+const lerp = (a, b, t) => a + (b - a) * t;
+
+const threadMain = document.getElementById('threadMain');
+const threadGlow = document.getElementById('threadGlow');
+const pauseRing = document.getElementById('pauseRing');
+const softAura = document.getElementById('softAura');
+const centerBead = document.getElementById('centerBead');
+
+// Build N sample points along a parametric curve that morphs from a tight organic knot -> open serene horizon
+const N = 96;
+function mixHex(c1, c2, t) {
+  const r = Math.round(lerp(c1[0], c2[0], t));
+  const g = Math.round(lerp(c1[1], c2[1], t));
+  const b = Math.round(lerp(c1[2], c2[2], t));
+  return `rgb(${r},${g},${b})`;
+}
+const CLAY = [201, 111, 75];
+const SAGE = [94, 111, 94];
+
+window.DURATION = 7.0;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const enter = easeOut(t / 0.8);
+  const fadeOut = t > 6.2 ? (1 - easeOut((t - 6.2) / 0.8)) : 1.0;
+
+  // Unravel progression: tight knot (0..2.1s), gentle breath pause (2.1..2.7s), smooth unravelling (2.6..5.4s)
+  const unravel = easeInOut((t - 2.45) / 2.95);
+  const tensionJitter = (1 - unravel) * Math.sin(t * 7.5) * 4.5;
+  const calmBreath = unravel * Math.sin((t - 2.5) * 1.45) * 10;
+
+  let d = '';
+  for (let i = 0; i <= N; i++) {
+    const u = i / N; // 0..1
+    const s = (u - 0.5) * 2; // -1..1
+
+    // Knotted state: organic multi-loop tangle centered around (525, 910)
+    const angle = s * Math.PI * 3.1;
+    const envelope = Math.exp(-s * s * 1.35);
+    const knotX = 525 + s * 225 + Math.sin(angle * 1.65) * 135 * envelope + Math.cos(angle * 2.4) * 52 * envelope;
+    const knotY = 910 + Math.cos(angle * 1.35) * 142 * envelope + Math.sin(angle * 2.8) * 68 * envelope + tensionJitter * Math.sin(u * 14);
+
+    // Open serene state: broad, gently breathing calm horizon inside mobile safe zone (x: 135..915)
+    const openX = 135 + u * 780;
+    const openY = 910 + Math.sin(u * Math.PI) * (-12 + calmBreath);
+
+    const x = lerp(knotX, openX, unravel);
+    const y = lerp(knotY, openY, unravel);
+    d += (i === 0 ? `M ${x.toFixed(1)} ${y.toFixed(1)}` : ` L ${x.toFixed(1)} ${y.toFixed(1)}`);
+  }
+
+  const col = mixHex(CLAY, SAGE, easeInOut((t - 2.7) / 2.5));
+  threadMain.setAttribute('d', d);
+  threadMain.setAttribute('stroke', col);
+  threadMain.setAttribute('opacity', (enter * fadeOut).toFixed(3));
+
+  threadGlow.setAttribute('d', d);
+  threadGlow.setAttribute('stroke', col);
+  threadGlow.setAttribute('opacity', (enter * 0.13 * fadeOut).toFixed(3));
+
+  // Breath pause ring expands quietly at the turning point (t=1.9..3.6s)
+  const ringP = clamp((t - 1.85) / 1.75);
+  const ringOp = (ringP > 0 && ringP < 1) ? Math.sin(ringP * Math.PI) * 0.42 * fadeOut : 0;
+  pauseRing.setAttribute('r', (95 + easeOut(ringP) * 190).toFixed(1));
+  pauseRing.setAttribute('opacity', ringOp.toFixed(3));
+
+  // Calm sage aura + centered resting bead after unravel completes
+  const settle = easeOut((t - 4.7) / 1.0);
+  softAura.setAttribute('opacity', (settle * 0.72 * fadeOut).toFixed(3));
+  softAura.setAttribute('r', (145 + Math.sin(t * 1.5) * 14).toFixed(1));
+  centerBead.setAttribute('cy', (910 + (-12 + calmBreath)).toFixed(1));
+  centerBead.setAttribute('opacity', (settle * fadeOut).toFixed(3));
+
+  if (whisperText) {
+    whisperEl.style.opacity = (easeOut((t - 4.5) / 0.85) * fadeOut).toFixed(3);
+  }
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

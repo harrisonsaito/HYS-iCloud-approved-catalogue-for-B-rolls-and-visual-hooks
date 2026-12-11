@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-12 Boundary & Self-Trust Circle — Minimal</title>
+<style>
+  @font-face { font-family: 'Lora'; src: url('../../brand/fonts/Lora-Italic-Variable.ttf') format('truetype'); font-weight: 400 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F5F0E6; }
+  body.bg-dark { background: #191816; }
+  body.bg-transparent { background: transparent; }
+
+  svg { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+
+  .whisper {
+    position: absolute; left: 95px; right: 125px; top: 1410px; text-align: center;
+    font-family: 'Lora', serif; font-style: italic; font-size: 38px;
+    color: #5C554D; letter-spacing: 0.015em; opacity: 0;
+  }
+  body.bg-dark .whisper, body.bg-transparent .whisper { color: #EAE2D6; text-shadow: 0 2px 16px rgba(15,13,11,0.7); }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="coreWarmth" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2B47E" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#C96F4B" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sageFill" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5E6F5E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#5E6F5E" stop-opacity="0.02"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer pressure ripples that press inward early, then soften and release -->
+  <path id="outerWave1" d="" fill="none" stroke="#C96F4B" stroke-width="2.2" opacity="0"/>
+  <path id="outerWave2" d="" fill="none" stroke="#B5836B" stroke-width="1.6" opacity="0"/>
+
+  <!-- Calm grounded inner boundary circle (sage) -->
+  <circle id="boundaryFill" cx="525" cy="910" r="10" fill="url(#sageFill)" opacity="0"/>
+  <circle id="boundaryRing" cx="525" cy="910" r="190" fill="none" stroke="#5E6F5E" stroke-width="3.6"
+          stroke-linecap="round" stroke-dasharray="1194" stroke-dashoffset="1194" opacity="0"/>
+
+  <!-- Warm luminous self-trust core -->
+  <circle id="coreAura" cx="525" cy="910" r="78" fill="url(#coreWarmth)" opacity="0"/>
+  <circle id="coreDot" cx="525" cy="910" r="11" fill="#C96F4B" opacity="0"/>
+</svg>
+
+<div class="whisper" id="whisper"></div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const bg = params.get('bg') || 'paper';
+if (bg === 'dark') document.body.classList.add('bg-dark');
+if (bg === 'transparent') document.body.classList.add('bg-transparent');
+const whisperText = params.get('whisper') || '';
+const whisperEl = document.getElementById('whisper');
+if (whisperText) whisperEl.textContent = whisperText;
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeInOut = t => { const x = clamp(t); return x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x+2, 3)/2; };
+
+const outerWave1 = document.getElementById('outerWave1');
+const outerWave2 = document.getElementById('outerWave2');
+const boundaryFill = document.getElementById('boundaryFill');
+const boundaryRing = document.getElementById('boundaryRing');
+const coreAura = document.getElementById('coreAura');
+const coreDot = document.getElementById('coreDot');
+
+function wavyCirclePath(cx, cy, baseR, wobbleAmp, phase, freq) {
+  const pts = 96;
+  let d = '';
+  for (let i = 0; i <= pts; i++) {
+    const a = (i / pts) * Math.PI * 2;
+    const r = baseR + Math.sin(a * freq + phase) * wobbleAmp + Math.cos(a * (freq + 2) - phase * 1.3) * (wobbleAmp * 0.48);
+    const x = cx + Math.cos(a) * r;
+    const y = cy + Math.sin(a) * r;
+    d += (i === 0 ? `M ${x.toFixed(1)} ${y.toFixed(1)}` : ` L ${x.toFixed(1)} ${y.toFixed(1)}`);
+  }
+  return d + ' Z';
+}
+
+window.DURATION = 8.0;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const enter = easeOut(t / 0.7);
+  const fadeOut = t > 7.15 ? (1 - easeOut((t - 7.15) / 0.85)) : 1.0;
+
+  // Phase 1 (0..2.2s): external pressure ripples crowd close and wobble
+  // Phase 2 (2.0..5.2s): steady sage boundary draws and expands with calm composure
+  // Phase 3 (5.0..8.0s): outer pressure softens, moves outward, and fades while core glows peacefully
+  const settle = easeInOut((t - 2.2) / 3.0);
+  const breath = Math.sin(t * 1.55);
+
+  const w1R = 235 - (1 - settle) * 55 + settle * 110;
+  const w1Amp = (1 - settle) * 24 + 2.5;
+  const w1Op = enter * (0.58 - settle * 0.44) * fadeOut;
+  outerWave1.setAttribute('d', wavyCirclePath(525, 910, w1R, w1Amp, t * 2.2, 5));
+  outerWave1.setAttribute('opacity', clamp(w1Op).toFixed(3));
+
+  const w2R = 295 - (1 - settle) * 65 + settle * 125;
+  const w2Amp = (1 - settle) * 18 + 2.0;
+  const w2Op = enter * (0.40 - settle * 0.32) * fadeOut;
+  outerWave2.setAttribute('d', wavyCirclePath(525, 910, w2R, w2Amp, -t * 1.8, 7));
+  outerWave2.setAttribute('opacity', clamp(w2Op).toFixed(3));
+
+  // Steady sage boundary ring draws smoothly around self
+  const drawP = easeInOut((t - 1.9) / 2.2);
+  const ringR = 175 + settle * 32 + settle * breath * 6;
+  const circ = 2 * Math.PI * ringR;
+  boundaryRing.setAttribute('r', ringR.toFixed(1));
+  boundaryRing.setAttribute('stroke-dasharray', circ.toFixed(1));
+  boundaryRing.setAttribute('stroke-dashoffset', (circ * (1 - drawP)).toFixed(1));
+  boundaryRing.setAttribute('opacity', (easeOut((t - 1.85) / 0.5) * 0.92 * fadeOut).toFixed(3));
+
+  boundaryFill.setAttribute('r', ringR.toFixed(1));
+  boundaryFill.setAttribute('opacity', (settle * 0.9 * fadeOut).toFixed(3));
+
+  // Warm grounded self-trust core
+  const coreJitter = (1 - settle) * Math.sin(t * 9.5) * 2.2;
+  coreDot.setAttribute('cx', (525 + coreJitter).toFixed(1));
+  coreDot.setAttribute('r', (9 + settle * 6 + settle * breath * 1.2).toFixed(1));
+  coreDot.setAttribute('opacity', (enter * fadeOut).toFixed(3));
+
+  coreAura.setAttribute('r', (44 + settle * 76 + breath * 10).toFixed(1));
+  coreAura.setAttribute('opacity', ((0.28 + settle * 0.62) * enter * fadeOut).toFixed(3));
+
+  if (whisperText) {
+    whisperEl.style.opacity = (easeOut((t - 5.1) / 0.85) * fadeOut).toFixed(3);
+  }
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

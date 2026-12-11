@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-09 Match-Strike Ignition Hook — Minimal</title>
+<style>
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: normal; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Italic-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  body.preview-bg {
+    background: radial-gradient(circle at 50% 24%, #2B241E 0%, #171513 58%, #0E0D0C 100%);
+  }
+
+  .top-scrim {
+    position: absolute; top: 0; left: 0; right: 0; height: 740px;
+    background: linear-gradient(180deg, rgba(16, 13, 11, 0.78) 0%, rgba(16, 13, 11, 0.44) 55%, rgba(16, 13, 11, 0) 100%);
+    opacity: 0; pointer-events: none;
+  }
+
+  .stage-svg {
+    position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-events: none;
+  }
+
+  .hook-wrap {
+    position: absolute; top: 345px; left: 95px; right: 125px;
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+  }
+  .line-mask { overflow: hidden; padding: 4px 12px; }
+  .line-text {
+    font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 78px;
+    line-height: 1.08; letter-spacing: -0.012em; color: #FAF7F2;
+    text-shadow: 0 4px 28px rgba(14, 11, 8, 0.85), 0 0 32px rgba(244, 169, 91, 0.22);
+    transform: translateY(108%); opacity: 0;
+  }
+  .line-text em { font-style: italic; color: #F0A870; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="top-scrim" id="scrim"></div>
+
+<svg class="stage-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7E2" stop-opacity="0.95"/>
+      <stop offset="22%" stop-color="#F6B268" stop-opacity="0.62"/>
+      <stop offset="56%" stop-color="#C96F4B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDF5" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#F7BA72" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strikeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C96F4B" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#F0A870" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FFF6DF" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle warm ambient bloom illuminating the hook area -->
+  <ellipse id="ambientWash" cx="525" cy="390" rx="340" ry="185" fill="url(#amberHalo)" opacity="0"/>
+
+  <!-- Matchstick strike hairline -->
+  <line id="strikeLine" x1="340" y1="296" x2="340" y2="296" stroke="url(#strikeGrad)" stroke-width="2.6" stroke-linecap="round" opacity="0"/>
+
+  <!-- Ignition flare & calm breathing ember -->
+  <circle id="flareBurst" cx="525" cy="296" r="10" fill="url(#amberHalo)" opacity="0"/>
+  <circle id="emberCore" cx="525" cy="296" r="8" fill="url(#coreGlow)" opacity="0"/>
+  <ellipse id="flameDrop" cx="525" cy="286" rx="5.5" ry="11" fill="#FFF7E2" filter="url(#softBlur)" opacity="0"/>
+
+  <!-- Five delicate rising sparks -->
+  <g id="sparks"></g>
+</svg>
+
+<div class="hook-wrap">
+  <div class="line-mask"><div class="line-text" id="line1">You don&rsquo;t have to</div></div>
+  <div class="line-mask"><div class="line-text" id="line2">keep <em>carrying</em> it</div></div>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+if (params.get('bg') !== 'transparent') document.body.classList.add('preview-bg');
+if (params.get('line1')) document.getElementById('line1').innerHTML = params.get('line1');
+if (params.get('line2') !== null) {
+  const l2 = params.get('line2');
+  document.getElementById('line2').innerHTML = l2;
+  if (!l2) document.getElementById('line2').parentElement.style.display = 'none';
+}
+const flareIntensity = params.get('flare') === 'subtle' ? 0.62 : 1.0;
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeOutExpo = t => { const x = clamp(t); return x === 1 ? 1 : 1 - Math.pow(2, -10 * x); };
+
+const scrim = document.getElementById('scrim');
+const ambientWash = document.getElementById('ambientWash');
+const strikeLine = document.getElementById('strikeLine');
+const flareBurst = document.getElementById('flareBurst');
+const emberCore = document.getElementById('emberCore');
+const flameDrop = document.getElementById('flameDrop');
+const sparksGroup = document.getElementById('sparks');
+const line1 = document.getElementById('line1');
+const line2 = document.getElementById('line2');
+
+const sparkSpecs = [
+  { dx: -46, dy: -68, r: 2.3, delay: 0.30, dur: 1.05, curve: -18 },
+  { dx:  52, dy: -82, r: 2.0, delay: 0.32, dur: 1.15, curve:  22 },
+  { dx: -18, dy: -96, r: 1.8, delay: 0.35, dur: 1.25, curve:  10 },
+  { dx:  26, dy: -56, r: 1.6, delay: 0.33, dur: 0.90, curve: -12 },
+  { dx:   4, dy: -110, r: 1.5, delay: 0.38, dur: 1.35, curve:  -8 }
+];
+
+const sparkEls = sparkSpecs.map(s => {
+  const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+  c.setAttribute('r', s.r);
+  c.setAttribute('fill', '#FCE0B2');
+  c.setAttribute('opacity', '0');
+  sparksGroup.appendChild(c);
+  return c;
+});
+
+window.DURATION = 4.5;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const fadeOut = t > 3.85 ? (1 - easeOut((t - 3.85) / 0.65)) : 1.0;
+
+  scrim.style.opacity = (easeOut(t / 0.45) * fadeOut).toFixed(3);
+
+  // Match strike line zips from x=350 -> x=525 between 0.06s and 0.34s, then recedes gracefully
+  const strikeIn = easeOutExpo((t - 0.06) / 0.28);
+  const strikeTail = easeOut((t - 0.22) / 0.48);
+  const xStart = 355 + strikeTail * 170;
+  const xEnd = 355 + strikeIn * 170;
+  strikeLine.setAttribute('x1', xStart.toFixed(2));
+  strikeLine.setAttribute('x2', xEnd.toFixed(2));
+  const strikeOp = t < 0.72 ? (1 - strikeTail * 0.92) * clamp(t / 0.1) : 0;
+  strikeLine.setAttribute('opacity', (strikeOp * fadeOut).toFixed(3));
+
+  // Initial flash bloom at t=0.31s -> settles into calm warm breathing glow
+  const ignite = easeOutExpo((t - 0.28) / 0.22);
+  const settle = easeOut((t - 0.44) / 0.75);
+  const breath = 0.92 + 0.08 * Math.sin(t * 4.2) + 0.03 * Math.sin(t * 11.7);
+
+  const burstR = ignite * (115 - settle * 68) * breath;
+  const burstOp = ignite * (0.95 - settle * 0.50) * flareIntensity * fadeOut;
+  flareBurst.setAttribute('r', Math.max(0.1, burstR).toFixed(2));
+  flareBurst.setAttribute('opacity', clamp(burstOp).toFixed(3));
+
+  const coreR = ignite * (15 - settle * 6.5) * breath;
+  emberCore.setAttribute('r', Math.max(0.1, coreR).toFixed(2));
+  emberCore.setAttribute('opacity', clamp(ignite * (1.0 - settle * 0.14) * fadeOut).toFixed(3));
+
+  flameDrop.setAttribute('cy', (290 - settle * 3 - Math.sin(t * 5.2) * 1.4).toFixed(2));
+  flameDrop.setAttribute('opacity', clamp(ignite * 0.78 * breath * flareIntensity * fadeOut).toFixed(3));
+
+  // Ambient amber light washing across the headline
+  const washOp = easeOut((t - 0.30) / 0.55) * (0.58 - settle * 0.22) * breath * flareIntensity * fadeOut;
+  ambientWash.setAttribute('opacity', clamp(washOp).toFixed(3));
+
+  // Organic rising ember sparks
+  sparkSpecs.forEach((s, idx) => {
+    const p = clamp((t - s.delay) / s.dur);
+    const ep = easeOut(p);
+    const cx = 525 + s.dx * ep + Math.sin(p * Math.PI) * s.curve;
+    const cy = 296 + s.dy * ep;
+    const op = (p > 0 && p < 1) ? Math.sin(p * Math.PI) * 0.92 * flareIntensity * fadeOut : 0;
+    sparkEls[idx].setAttribute('cx', cx.toFixed(2));
+    sparkEls[idx].setAttribute('cy', cy.toFixed(2));
+    sparkEls[idx].setAttribute('opacity', op.toFixed(3));
+  });
+
+  // Typography rises cleanly out of the ignition warmth
+  const l1 = easeOut((t - 0.42) / 0.68);
+  line1.style.opacity = (l1 * fadeOut).toFixed(3);
+  line1.style.transform = `translateY(${((1 - l1) * 108).toFixed(2)}%)`;
+
+  const l2 = easeOut((t - 0.64) / 0.68);
+  line2.style.opacity = (l2 * fadeOut).toFixed(3);
+  line2.style.transform = `translateY(${((1 - l2) * 108).toFixed(2)}%)`;
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
