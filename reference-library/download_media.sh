@@ -2,18 +2,18 @@
 set -euo pipefail
 
 # Fetches binary media packs for the Return to Self Reference Media Library
-# from GitHub Release v1.1-return-to-self-library into this directory.
+# from GitHub Release v1.2-return-to-self-library into this directory.
 #
 # Usage:
-#   ./download_media.sh              # Download all 5 packs (~303.7 MB)
-#   ./download_media.sh --music      # 15 original music tracks (voice-ready + masters, ~83.59 MB)
-#   ./download_media.sh --sfx        # 4 organic Foley SFX stingers (incl. matchstick strike, ~0.36 MB)
-#   ./download_media.sh --broll-9x16 # 16 vertical 9:16 B-roll clips (~87.97 MB)
-#   ./download_media.sh --broll-16x9 # 16 widescreen 16:9 B-roll clips (~114.01 MB)
-#   ./download_media.sh --mg         # 12 motion graphics previews + 9 VP9 alpha overlays (~17.78 MB)
+#   ./download_media.sh              # Download all 5 packs (~437.6 MB)
+#   ./download_media.sh --music      # 20 original music tracks (voice-ready + masters, ~112.37 MB)
+#   ./download_media.sh --sfx        # 8 organic Foley SFX stingers (~0.71 MB)
+#   ./download_media.sh --broll-9x16 # 22 vertical 9:16 B-roll clips (~132.96 MB)
+#   ./download_media.sh --broll-16x9 # 22 widescreen 16:9 B-roll clips (~171.02 MB)
+#   ./download_media.sh --mg         # 16 motion graphics previews + 13 VP9 alpha overlays (~20.56 MB)
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-RELEASE_BASE="https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library"
+RELEASE_BASE="https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library"
 
 PACKS=()
 if [ "$#" -eq 0 ]; then

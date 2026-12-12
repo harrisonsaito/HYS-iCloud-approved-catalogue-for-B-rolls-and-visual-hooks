@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-13 The Pause Gap — Minimal</title>
+<style>
+  @font-face { font-family: 'Lora'; src: url('../../brand/fonts/Lora-Italic-Variable.ttf') format('truetype'); font-weight: 400 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F5F0E6; }
+  body.bg-dark { background: #191816; }
+  body.bg-transparent { background: transparent; }
+
+  svg { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+
+  .whisper {
+    position: absolute; left: 95px; right: 125px; top: 1320px; text-align: center;
+    font-family: 'Lora', serif; font-style: italic; font-size: 38px;
+    color: #5C554D; letter-spacing: 0.015em; opacity: 0;
+  }
+  body.bg-dark .whisper, body.bg-transparent .whisper { color: #EAE2D6; text-shadow: 0 2px 16px rgba(15,13,11,0.7); }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paperLight" cx="50%" cy="47%" r="55%">
+      <stop offset="0%" stop-color="#FDFBF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EDE4D5" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="gapGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F6B268" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#C96F4B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emberDot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBF0" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#F2AA66" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect id="bgGlow" width="1080" height="1920" fill="url(#paperLight)"/>
+
+  <!-- Breathing spacious pause aura in the center -->
+  <circle id="pauseAura" cx="525" cy="910" r="120" fill="url(#gapGlow)" opacity="0"/>
+  <circle id="pauseRingOuter" cx="525" cy="910" r="80" fill="none" stroke="#B59C7F" stroke-width="1.4" stroke-dasharray="4 10" opacity="0"/>
+  <circle id="pauseRingInner" cx="525" cy="910" r="44" fill="none" stroke="#C96F4B" stroke-width="1.8" opacity="0"/>
+
+  <!-- Left incoming reactive impulse (terracotta) -->
+  <path id="leftGlow" d="" fill="none" stroke="#C96F4B" stroke-width="11" stroke-linecap="round" opacity="0"/>
+  <path id="leftLine" d="" fill="none" stroke="#C96F4B" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+
+  <!-- Right outgoing composed choice (eucalyptus sage) -->
+  <path id="rightGlow" d="" fill="none" stroke="#5E6F5E" stroke-width="12" stroke-linecap="round" opacity="0"/>
+  <path id="rightLine" d="" fill="none" stroke="#5E6F5E" stroke-width="4.2" stroke-linecap="round" opacity="0"/>
+
+  <!-- Subtle vertical breath brackets defining the pause space -->
+  <line id="markL" x1="445" y1="860" x2="445" y2="960" stroke="#B59C7F" stroke-width="1.6" stroke-linecap="round" opacity="0"/>
+  <line id="markR" x1="605" y1="860" x2="605" y2="960" stroke="#B59C7F" stroke-width="1.6" stroke-linecap="round" opacity="0"/>
+
+  <!-- Calm centered golden ember representing awareness inside the pause -->
+  <circle id="centerEmber" cx="525" cy="910" r="9" fill="url(#emberDot)" opacity="0"/>
+</svg>
+
+<div class="whisper" id="whisper"></div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const bg = params.get('bg') || 'paper';
+if (bg === 'dark') { document.body.classList.add('bg-dark'); document.getElementById('bgGlow').style.display = 'none'; }
+if (bg === 'transparent') { document.body.classList.add('bg-transparent'); document.getElementById('bgGlow').style.display = 'none'; }
+const whisperText = params.get('whisper') || '';
+const whisperEl = document.getElementById('whisper');
+if (whisperText) whisperEl.textContent = whisperText;
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeInOut = t => { const x = clamp(t); return x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x+2, 3)/2; };
+
+const leftLine = document.getElementById('leftLine');
+const leftGlow = document.getElementById('leftGlow');
+const rightLine = document.getElementById('rightLine');
+const rightGlow = document.getElementById('rightGlow');
+const pauseAura = document.getElementById('pauseAura');
+const pauseRingOuter = document.getElementById('pauseRingOuter');
+const pauseRingInner = document.getElementById('pauseRingInner');
+const markL = document.getElementById('markL');
+const markR = document.getElementById('markR');
+const centerEmber = document.getElementById('centerEmber');
+
+window.DURATION = 7.5;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const fadeOut = t > 6.65 ? (1 - easeOut((t - 6.65) / 0.85)) : 1.0;
+
+  // Phase 1 (0..2.0s): Brisk terracotta stimulus impulse rushes in from x=125 toward x=460
+  const leftProg = easeOut(t / 1.9);
+  // Phase 2 (2.0..4.2s): The pause gap gently widens (half-width expands from 28 -> 112px)
+  const gapOpen = easeInOut((t - 1.9) / 1.9);
+  const halfGap = 28 + gapOpen * 84;
+  const leftEnd = 525 - halfGap;
+  const rightStart = 525 + halfGap;
+
+  // Incoming reactive line softens slightly once the pause opens
+  const settleLeft = easeInOut((t - 2.3) / 2.2);
+  const leftSteps = 52;
+  let dL = '';
+  const curLeftX = 125 + (leftEnd - 125) * leftProg;
+  for (let i = 0; i <= leftSteps; i++) {
+    const u = i / leftSteps;
+    const x = 125 + (curLeftX - 125) * u;
+    const amp = (1 - settleLeft * 0.58) * (24 + 14 * Math.sin(u * Math.PI));
+    const jitter = Math.sin(u * 26 - t * 6.5) * amp * Math.sin(u * Math.PI * 0.92);
+    const y = 910 + jitter;
+    dL += (i === 0 ? `M ${x.toFixed(1)} ${y.toFixed(1)}` : ` L ${x.toFixed(1)} ${y.toFixed(1)}`);
+  }
+  const leftOp = clamp(t / 0.35) * (1 - settleLeft * 0.28) * fadeOut;
+  leftLine.setAttribute('d', dL);
+  leftLine.setAttribute('opacity', leftOp.toFixed(3));
+  leftGlow.setAttribute('d', dL);
+  leftGlow.setAttribute('opacity', (leftOp * 0.14).toFixed(3));
+
+  // Center pause space opens & breathes
+  const pauseAppear = easeOut((t - 1.65) / 0.9);
+  const breath = Math.sin((t - 1.8) * 1.65);
+  pauseAura.setAttribute('r', (90 + gapOpen * 88 + breath * 12).toFixed(1));
+  pauseAura.setAttribute('opacity', (pauseAppear * 0.85 * fadeOut).toFixed(3));
+
+  pauseRingOuter.setAttribute('r', (64 + gapOpen * 62 + breath * 7).toFixed(1));
+  pauseRingOuter.setAttribute('opacity', (pauseAppear * 0.42 * fadeOut).toFixed(3));
+
+  pauseRingInner.setAttribute('r', (34 + gapOpen * 40 + breath * 4).toFixed(1));
+  pauseRingInner.setAttribute('opacity', (pauseAppear * (0.55 - gapOpen * 0.20) * fadeOut).toFixed(3));
+
+  centerEmber.setAttribute('r', (8 + gapOpen * 5.5 + breath * 1.4).toFixed(2));
+  centerEmber.setAttribute('opacity', (pauseAppear * fadeOut).toFixed(3));
+
+  const bracketOp = easeOut((t - 2.3) / 0.8) * 0.38 * fadeOut;
+  markL.setAttribute('x1', (leftEnd + 16).toFixed(1));
+  markL.setAttribute('x2', (leftEnd + 16).toFixed(1));
+  markL.setAttribute('opacity', bracketOp.toFixed(3));
+  markR.setAttribute('x1', (rightStart - 16).toFixed(1));
+  markR.setAttribute('x2', (rightStart - 16).toFixed(1));
+  markR.setAttribute('opacity', bracketOp.toFixed(3));
+
+  // Phase 3 (3.4..6.0s): Composed sage response flows gently outward to x=925
+  const rightProg = easeInOut((t - 3.35) / 2.35);
+  if (rightProg > 0) {
+    const rightSteps = 52;
+    let dR = '';
+    const curRightX = rightStart + (925 - rightStart) * rightProg;
+    for (let i = 0; i <= rightSteps; i++) {
+      const u = i / rightSteps;
+      const x = rightStart + (curRightX - rightStart) * u;
+      const calmWave = Math.sin(u * Math.PI * 1.5 - t * 1.4) * 11 * Math.sin(u * Math.PI * 0.85);
+      const y = 910 + calmWave;
+      dR += (i === 0 ? `M ${x.toFixed(1)} ${y.toFixed(1)}` : ` L ${x.toFixed(1)} ${y.toFixed(1)}`);
+    }
+    const rightOp = easeOut((t - 3.35) / 0.55) * fadeOut;
+    rightLine.setAttribute('d', dR);
+    rightLine.setAttribute('opacity', rightOp.toFixed(3));
+    rightGlow.setAttribute('d', dR);
+    rightGlow.setAttribute('opacity', (rightOp * 0.14).toFixed(3));
+  } else {
+    rightLine.setAttribute('opacity', '0');
+    rightGlow.setAttribute('opacity', '0');
+  }
+
+  if (whisperText) {
+    whisperEl.style.opacity = (easeOut((t - 4.4) / 0.85) * fadeOut).toFixed(3);
+  }
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

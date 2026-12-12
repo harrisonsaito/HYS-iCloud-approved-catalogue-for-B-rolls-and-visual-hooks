@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-16 Minimal Series / Chapter Title Opener — Minimal</title>
+<style>
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: normal; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('../../brand/fonts/CormorantGaramond-Italic-Variable.ttf') format('truetype'); font-weight: 300 700; font-style: italic; }
+  @font-face { font-family: 'Nunito'; src: url('../../brand/fonts/Nunito-Variable.ttf') format('truetype'); font-weight: 400 800; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  body.bg-dark { background: radial-gradient(circle at 46% 32%, #24211D 0%, #151412 68%, #0E0D0C 100%); }
+  body.bg-paper { background: #F5F0E6; }
+
+  .scrim {
+    position: absolute; top: 0; left: 0; right: 0; height: 760px;
+    background: linear-gradient(180deg, rgba(16, 13, 11, 0.72) 0%, rgba(16, 13, 11, 0.34) 58%, rgba(16, 13, 11, 0) 100%);
+    opacity: 0; pointer-events: none;
+  }
+  body.bg-paper .scrim { display: none; }
+
+  svg { position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-events: none; }
+
+  .title-block {
+    position: absolute; top: 325px; left: 135px; right: 165px;
+    display: flex; flex-direction: column; align-items: flex-start;
+  }
+  .eyebrow {
+    font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 20px;
+    letter-spacing: 0.28em; text-transform: uppercase; color: #D9A179;
+    margin-bottom: 34px; opacity: 0; transform: translateY(10px);
+  }
+  body.bg-paper .eyebrow { color: #B56442; }
+
+  .title-mask { overflow: hidden; padding-top: 6px; padding-bottom: 10px; }
+  .title-text {
+    font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 80px;
+    line-height: 1.06; letter-spacing: -0.012em; color: #FAF7F2;
+    text-shadow: 0 4px 26px rgba(14, 11, 8, 0.75);
+    opacity: 0; transform: translateY(96%);
+  }
+  .title-text em { font-style: italic; color: #F0A870; font-weight: 500; }
+  body.bg-paper .title-text { color: #1B1A18; text-shadow: none; }
+  body.bg-paper .title-text em { color: #C96F4B; }
+</style>
+</head>
+<body>
+<div class="scrim" id="scrim"></div>
+
+<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="emberHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF9E8" stop-opacity="0.98"/>
+      <stop offset="35%" stop-color="#F2AA66" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2AA66" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#C96F4B" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#B59C7F" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hairline cedar-gold rule drawn from the ember -->
+  <line id="ruleLine" x1="135" y1="376" x2="135" y2="376" stroke="url(#ruleGrad)" stroke-width="2.0" stroke-linecap="round" opacity="0"/>
+
+  <!-- Subtle breathing match ember anchored on the left -->
+  <circle id="emberGlow" cx="135" cy="376" r="24" fill="url(#emberHalo)" opacity="0"/>
+  <circle id="emberDot" cx="135" cy="376" r="4.8" fill="#FFF8E6" opacity="0"/>
+</svg>
+
+<div class="title-block">
+  <div class="eyebrow" id="eyebrow">Return to Self</div>
+  <div class="title-mask"><div class="title-text" id="titleText">The Quiet <em>Pivot</em></div></div>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const bg = params.get('bg') || 'dark';
+if (bg === 'dark') document.body.classList.add('bg-dark');
+if (bg === 'paper') document.body.classList.add('bg-paper');
+if (params.get('eyebrow') !== null) {
+  const eb = params.get('eyebrow');
+  document.getElementById('eyebrow').textContent = eb;
+  if (!eb) document.getElementById('eyebrow').style.display = 'none';
+}
+if (params.get('title')) document.getElementById('titleText').innerHTML = params.get('title');
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeOutExpo = t => { const x = clamp(t); return x === 1 ? 1 : 1 - Math.pow(2, -10 * x); };
+
+const scrim = document.getElementById('scrim');
+const ruleLine = document.getElementById('ruleLine');
+const emberGlow = document.getElementById('emberGlow');
+const emberDot = document.getElementById('emberDot');
+const eyebrowEl = document.getElementById('eyebrow');
+const titleEl = document.getElementById('titleText');
+
+window.DURATION = 4.5;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const fadeOut = t > 3.8 ? (1 - easeOut((t - 3.8) / 0.7)) : 1.0;
+
+  scrim.style.opacity = (easeOut(t / 0.45) * fadeOut).toFixed(3);
+
+  // Ember ignites gently at t=0.10s
+  const ign = easeOutExpo((t - 0.08) / 0.30);
+  const breath = 0.92 + 0.08 * Math.sin(t * 3.8);
+  emberGlow.setAttribute('r', (32 * ign * breath).toFixed(1));
+  emberGlow.setAttribute('opacity', (ign * 0.85 * fadeOut).toFixed(3));
+  emberDot.setAttribute('opacity', (ign * fadeOut).toFixed(3));
+
+  // Hairline rule glides right from x=135 -> x=895
+  const ruleP = easeOutExpo((t - 0.22) / 0.85);
+  ruleLine.setAttribute('x2', (135 + 760 * ruleP).toFixed(1));
+  ruleLine.setAttribute('opacity', (clamp(t / 0.28) * fadeOut).toFixed(3));
+
+  // Eyebrow fades calmly above rule
+  const ebP = easeOut((t - 0.36) / 0.55);
+  eyebrowEl.style.opacity = (ebP * fadeOut).toFixed(3);
+  eyebrowEl.style.transform = `translateY(${((1 - ebP) * 10).toFixed(1)}px)`;
+
+  // Main Cormorant Garamond title rises smoothly below rule
+  const tP = easeOut((t - 0.48) / 0.72);
+  titleEl.style.opacity = (tP * fadeOut).toFixed(3);
+  titleEl.style.transform = `translateY(${((1 - tP) * 96).toFixed(1)}%)`;
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

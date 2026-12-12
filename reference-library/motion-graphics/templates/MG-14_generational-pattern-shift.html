@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-14 Generational Pattern Shift — Minimal</title>
+<style>
+  @font-face { font-family: 'Lora'; src: url('../../brand/fonts/Lora-Italic-Variable.ttf') format('truetype'); font-weight: 400 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F5F0E6; }
+  body.bg-dark { background: #191816; }
+  body.bg-transparent { background: transparent; }
+
+  svg { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+
+  .whisper {
+    position: absolute; left: 95px; right: 125px; top: 1490px; text-align: center;
+    font-family: 'Lora', serif; font-style: italic; font-size: 38px;
+    color: #5C554D; letter-spacing: 0.015em; opacity: 0;
+  }
+  body.bg-dark .whisper, body.bg-transparent .whisper { color: #EAE2D6; text-shadow: 0 2px 16px rgba(15,13,11,0.7); }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paperLight" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#FDFBF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EDE4D5" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="pivotAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF4DA" stop-opacity="0.9"/>
+      <stop offset="32%" stop-color="#EFA867" stop-opacity="0.45"/>
+      <stop offset="72%" stop-color="#C96F4B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="newArcGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8A262"/>
+      <stop offset="45%" stop-color="#768B73"/>
+      <stop offset="100%" stop-color="#5E6F5E"/>
+    </linearGradient>
+  </defs>
+
+  <rect id="bgGlow" width="1080" height="1920" fill="url(#paperLight)"/>
+
+  <!-- Inherited repeating loops descending from above -->
+  <path id="echo1" d="" fill="none" stroke="#9C7A69" stroke-width="2.0" stroke-linecap="round" opacity="0"/>
+  <path id="echo2" d="" fill="none" stroke="#B58068" stroke-width="2.6" stroke-linecap="round" opacity="0"/>
+  <path id="echo3" d="" fill="none" stroke="#C96F4B" stroke-width="3.6" stroke-linecap="round" opacity="0"/>
+
+  <!-- The turning-point warm ember ("It ends with me") -->
+  <circle id="pivotHalo" cx="525" cy="915" r="10" fill="url(#pivotAura)" opacity="0"/>
+  <circle id="pivotRing" cx="525" cy="915" r="32" fill="none" stroke="#D78E56" stroke-width="1.6" opacity="0"/>
+  <circle id="pivotCore" cx="525" cy="915" r="8" fill="#FFF8E8" opacity="0"/>
+
+  <!-- Clear open future arcs branching gently downward -->
+  <path id="futureGlow" d="" fill="none" stroke="#5E6F5E" stroke-width="13" stroke-linecap="round" opacity="0"/>
+  <path id="futureMain" d="" fill="none" stroke="url(#newArcGrad)" stroke-width="4.4" stroke-linecap="round" opacity="0"/>
+  <path id="futureWingL" d="" fill="none" stroke="#5E6F5E" stroke-width="2.0" stroke-linecap="round" opacity="0"/>
+  <path id="futureWingR" d="" fill="none" stroke="#5E6F5E" stroke-width="2.0" stroke-linecap="round" opacity="0"/>
+</svg>
+
+<div class="whisper" id="whisper"></div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const bg = params.get('bg') || 'paper';
+if (bg === 'dark') { document.body.classList.add('bg-dark'); document.getElementById('bgGlow').style.display = 'none'; }
+if (bg === 'transparent') { document.body.classList.add('bg-transparent'); document.getElementById('bgGlow').style.display = 'none'; }
+const whisperText = params.get('whisper') || '';
+const whisperEl = document.getElementById('whisper');
+if (whisperText) whisperEl.textContent = whisperText;
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeInOut = t => { const x = clamp(t); return x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x+2, 3)/2; };
+
+const echo1 = document.getElementById('echo1');
+const echo2 = document.getElementById('echo2');
+const echo3 = document.getElementById('echo3');
+const pivotHalo = document.getElementById('pivotHalo');
+const pivotRing = document.getElementById('pivotRing');
+const pivotCore = document.getElementById('pivotCore');
+const futureGlow = document.getElementById('futureGlow');
+const futureMain = document.getElementById('futureMain');
+const futureWingL = document.getElementById('futureWingL');
+const futureWingR = document.getElementById('futureWingR');
+
+function buildDescendPath(progress, xOffset, freq, ampScale, t) {
+  const N = 64;
+  const yStart = 320;
+  const yEnd = 320 + (915 - 320) * progress;
+  let d = '';
+  for (let i = 0; i <= N; i++) {
+    const u = i / N;
+    const y = yStart + (yEnd - yStart) * u;
+    const taper = Math.sin(u * Math.PI) * (1 - u * 0.45);
+    const x = 525 + xOffset * (1 - u) + Math.sin(u * Math.PI * freq + t * 1.2) * 78 * ampScale * taper
+              + Math.cos(u * Math.PI * (freq * 1.9)) * 22 * ampScale * taper;
+    d += (i === 0 ? `M ${x.toFixed(1)} ${y.toFixed(1)}` : ` L ${x.toFixed(1)} ${y.toFixed(1)}`);
+  }
+  return d;
+}
+
+window.DURATION = 8.0;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const fadeOut = t > 7.15 ? (1 - easeOut((t - 7.15) / 0.85)) : 1.0;
+
+  // Phase 1 (0..2.7s): Three inherited echoing threads descend from top toward center (525, 915)
+  const p1 = easeInOut((t - 0.05) / 2.2);
+  const p2 = easeInOut((t - 0.35) / 2.2);
+  const p3 = easeInOut((t - 0.65) / 2.2);
+  const softenPast = easeInOut((t - 3.6) / 2.2);
+
+  if (p1 > 0) {
+    echo1.setAttribute('d', buildDescendPath(p1, -110, 5.2, 0.85, t));
+    echo1.setAttribute('opacity', ((0.38 - softenPast * 0.22) * clamp(t / 0.4) * fadeOut).toFixed(3));
+  }
+  if (p2 > 0) {
+    echo2.setAttribute('d', buildDescendPath(p2, 95, 4.6, 0.92, t + 0.5));
+    echo2.setAttribute('opacity', ((0.52 - softenPast * 0.28) * clamp((t - 0.3) / 0.4) * fadeOut).toFixed(3));
+  }
+  if (p3 > 0) {
+    echo3.setAttribute('d', buildDescendPath(p3, -16, 6.0, 1.0, t + 1.1));
+    echo3.setAttribute('opacity', ((0.90 - softenPast * 0.38) * clamp((t - 0.6) / 0.4) * fadeOut).toFixed(3));
+  }
+
+  // Phase 2 (2.5..4.2s): Warm amber pivot point ignites & holds calmly at (525, 915)
+  const piv = easeOut((t - 2.55) / 0.85);
+  const breath = 1 + 0.06 * Math.sin(t * 2.4);
+  pivotHalo.setAttribute('r', (115 * piv * breath).toFixed(1));
+  pivotHalo.setAttribute('opacity', (piv * 0.92 * fadeOut).toFixed(3));
+  pivotCore.setAttribute('r', (11 * piv * breath).toFixed(2));
+  pivotCore.setAttribute('opacity', (piv * fadeOut).toFixed(3));
+
+  const ringP = clamp((t - 2.7) / 1.9);
+  const ringOp = (ringP > 0 && ringP < 1) ? Math.sin(ringP * Math.PI) * 0.52 * fadeOut : 0;
+  pivotRing.setAttribute('r', (28 + easeOut(ringP) * 145).toFixed(1));
+  pivotRing.setAttribute('opacity', ringOp.toFixed(3));
+
+  // Phase 3 (3.45..6.4s): One clear grounded vertical-arc channel & open spacious wings descend
+  const fut = easeInOut((t - 3.45) / 2.45);
+  if (fut > 0) {
+    const N = 48;
+    const yEnd = 915 + 500 * fut;
+    let dMain = '', dWL = '', dWR = '';
+    for (let i = 0; i <= N; i++) {
+      const u = i / N;
+      const y = 915 + (yEnd - 915) * u;
+      const sway = Math.sin(u * Math.PI * 0.8) * 14 * Math.sin(t * 0.9);
+      const xm = 525 + sway * 0.3;
+      dMain += (i === 0 ? `M ${xm.toFixed(1)} ${y.toFixed(1)}` : ` L ${xm.toFixed(1)} ${y.toFixed(1)}`);
+
+      const spread = Math.pow(u, 1.35) * 215 * fut;
+      const xl = 525 - spread;
+      const xr = 525 + spread;
+      dWL += (i === 0 ? `M ${xl.toFixed(1)} ${y.toFixed(1)}` : ` L ${xl.toFixed(1)} ${y.toFixed(1)}`);
+      dWR += (i === 0 ? `M ${xr.toFixed(1)} ${y.toFixed(1)}` : ` L ${xr.toFixed(1)} ${y.toFixed(1)}`);
+    }
+    const fOp = easeOut((t - 3.45) / 0.65) * fadeOut;
+    futureMain.setAttribute('d', dMain);
+    futureMain.setAttribute('opacity', fOp.toFixed(3));
+    futureGlow.setAttribute('d', dMain);
+    futureGlow.setAttribute('opacity', (fOp * 0.14).toFixed(3));
+    futureWingL.setAttribute('d', dWL);
+    futureWingL.setAttribute('opacity', (fOp * 0.42).toFixed(3));
+    futureWingR.setAttribute('d', dWR);
+    futureWingR.setAttribute('opacity', (fOp * 0.42).toFixed(3));
+  }
+
+  if (whisperText) {
+    whisperEl.style.opacity = (easeOut((t - 4.7) / 0.85) * fadeOut).toFixed(3);
+  }
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

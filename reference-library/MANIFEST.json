@@ -1,16 +1,16 @@
 {
-  "schema_version": "1.2.0",
-  "generated_at_utc": "2026-12-11T11:24:34Z",
+  "schema_version": "1.3.0",
+  "generated_at_utc": "2026-12-12T02:32:23Z",
   "brand": "Return to Self \u2014 Harrison Saito",
   "slogan": "Compassion. Clarity. Courage.",
   "summary": {
-    "music_tracks": 15,
-    "music_files_total": 30,
-    "sound_design_sfx": 4,
-    "broll_concepts": 16,
-    "broll_files_total": 32,
-    "motion_graphics_templates": 12,
-    "motion_graphics_alpha_overlays": 9,
+    "music_tracks": 20,
+    "music_files_total": 40,
+    "sound_design_sfx": 8,
+    "broll_concepts": 22,
+    "broll_files_total": 44,
+    "motion_graphics_templates": 16,
+    "motion_graphics_alpha_overlays": 13,
     "brand_tokens": "brand/brand-tokens.json",
     "subtitle_preset": "motion-graphics/subtitles/return-to-self-9x16.ass",
     "renderer_cli": "motion-graphics/render_template.py",
@@ -43,7 +43,7 @@
         "size_mb": 2.75,
         "sha256_16": "d3a302c027944534",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-01_rain-on-the-engawa_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-01_rain-on-the-engawa_master.mp3",
@@ -51,7 +51,7 @@
         "size_mb": 2.75,
         "sha256_16": "6bb6f63ffc09030f",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-01_rain-on-the-engawa_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -81,7 +81,7 @@
         "size_mb": 2.75,
         "sha256_16": "7a2c62ecbd14da1c",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-02_weight-carried_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-02_weight-carried_master.mp3",
@@ -89,7 +89,7 @@
         "size_mb": 2.75,
         "sha256_16": "2a5628fe278fbe40",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-02_weight-carried_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -119,7 +119,7 @@
         "size_mb": 2.75,
         "sha256_16": "25d04839097c670a",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-03_exhale-and-return_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-03_exhale-and-return_master.mp3",
@@ -127,7 +127,7 @@
         "size_mb": 2.75,
         "sha256_16": "805b7514d556ec02",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-03_exhale-and-return_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -157,7 +157,7 @@
         "size_mb": 2.75,
         "sha256_16": "7eca87fc761c416a",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-04_hand-on-chest_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-04_hand-on-chest_master.mp3",
@@ -165,7 +165,7 @@
         "size_mb": 2.75,
         "sha256_16": "cb5590ec734685b5",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-04_hand-on-chest_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -195,7 +195,7 @@
         "size_mb": 2.75,
         "sha256_16": "a45a2a2c17f101e2",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-05_beneath-the-anger_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-05_beneath-the-anger_master.mp3",
@@ -203,7 +203,7 @@
         "size_mb": 2.75,
         "sha256_16": "afbc766e35b10688",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-05_beneath-the-anger_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -233,7 +233,7 @@
         "size_mb": 2.75,
         "sha256_16": "8c9ac9f313dcebb9",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-06_after-the-shift_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-06_after-the-shift_master.mp3",
@@ -241,7 +241,7 @@
         "size_mb": 2.75,
         "sha256_16": "173fb6bb6124f0b9",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-06_after-the-shift_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -271,7 +271,7 @@
         "size_mb": 2.75,
         "sha256_16": "5ab8d2c30075827c",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-07_room-to-play_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-07_room-to-play_master.mp3",
@@ -279,7 +279,7 @@
         "size_mb": 2.75,
         "sha256_16": "90173ffcfa88a4c6",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-07_room-to-play_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -309,7 +309,7 @@
         "size_mb": 2.75,
         "sha256_16": "808203a02a7512d2",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-08_quiet-discipline_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-08_quiet-discipline_master.mp3",
@@ -317,7 +317,7 @@
         "size_mb": 2.75,
         "sha256_16": "596f080d07c2bf41",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-08_quiet-discipline_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -347,7 +347,7 @@
         "size_mb": 2.75,
         "sha256_16": "9dea2be9d0134bb0",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-09_late-night-noise_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-09_late-night-noise_master.mp3",
@@ -355,7 +355,7 @@
         "size_mb": 2.75,
         "sha256_16": "33d468c3f7ca8771",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-09_late-night-noise_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -385,7 +385,7 @@
         "size_mb": 3.43,
         "sha256_16": "6591d58986c02e30",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-10_morning-shoji_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-10_morning-shoji_master.mp3",
@@ -393,7 +393,7 @@
         "size_mb": 3.43,
         "sha256_16": "c8fe3e8bd0183c1a",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MUS-10_morning-shoji_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "wave": 1
     },
@@ -425,7 +425,7 @@
         "sha256": "9955ce313142b725ae38fe7650c88882884704540484c5e3e7684ea09a44e833",
         "sha256_16": "9955ce313142b725",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-11_first-spark_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-11_first-spark_master.mp3",
@@ -434,7 +434,7 @@
         "sha256": "2c1f3533750faa545ceaeed665ec3d08d602d1e5d944b04f86b7b7f5ff068efe",
         "sha256_16": "2c1f3533750faa54",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-11_first-spark_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       }
     },
     {
@@ -465,7 +465,7 @@
         "sha256": "702a7a147308a812636712eb03b3d89e168f5a69e0c490d1a9cd3f2dfaf59060",
         "sha256_16": "702a7a147308a812",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-12_outgrowing-the-shell_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-12_outgrowing-the-shell_master.mp3",
@@ -474,7 +474,7 @@
         "sha256": "30fb7fa4e7b6c75896f3b75851f701a766bc5ec63b83434612ee19e07993e1eb",
         "sha256_16": "30fb7fa4e7b6c758",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-12_outgrowing-the-shell_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       }
     },
     {
@@ -505,7 +505,7 @@
         "sha256": "6135dc5cb6e4de7f7d6d0df625b8ab02816fd1cc0b3e2221f54f2892d8d125cc",
         "sha256_16": "6135dc5cb6e4de7f",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-13_before-the-words_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-13_before-the-words_master.mp3",
@@ -514,7 +514,7 @@
         "sha256": "8de8df2ebea691349a8d7f2df0b4235e5dfcfb36666896b780345113e0902ef7",
         "sha256_16": "8de8df2ebea69134",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-13_before-the-words_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       }
     },
     {
@@ -545,7 +545,7 @@
         "sha256": "dda965755564901adec09c1cb334a808bd918687f0c50b872dc423ecd20be7ee",
         "sha256_16": "dda965755564901a",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-14_cedar-and-stillness_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-14_cedar-and-stillness_master.mp3",
@@ -554,7 +554,7 @@
         "sha256": "2e1a5de33dc634f5baa91c5b3dd5200d5cc20755182e4de3a9fc42071b682879",
         "sha256_16": "2e1a5de33dc634f5",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-14_cedar-and-stillness_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       }
     },
     {
@@ -585,7 +585,7 @@
         "sha256": "99f7d8aaaa9dfe5fce4f34fb10da6488addf110c7494d1ce00ed811716dd1bff",
         "sha256_16": "99f7d8aaaa9dfe5f",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-15_home-to-yourself_voice-bed.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "master": {
         "path": "music/masters/MUS-15_home-to-yourself_master.mp3",
@@ -594,7 +594,208 @@
         "sha256": "02229855f3100ede6a63ed698e13b2696bb42bc1a9be8c894bc83f8e5c345559",
         "sha256_16": "02229855f3100ede",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MUS-15_home-to-yourself_master.mp3",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      }
+    },
+    {
+      "id": "MUS-16",
+      "wave": 3,
+      "title": "Ends With Me",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Honouring ancestral weight -> quiet resolve -> tender generational release",
+      "best_for": "breaking inherited family/father patterns, generational healing, becoming who you needed",
+      "instrumentation": "Expressive close-mic solo cello + sparse warm felt piano + delicate Japanese koto harmonics",
+      "tags": [
+        "generational-healing",
+        "lineage",
+        "father-wounds",
+        "women",
+        "men"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-16_ends-with-me_voice-bed.mp3",
+        "integrated_lufs": -25.5,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256": "2d4f633597bdb67e882c4f9048fc0691dc4989fdcaab1beaa68a1b6231b3eb80",
+        "sha256_16": "2d4f633597bdb67e",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-16_ends-with-me_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      },
+      "master": {
+        "path": "music/masters/MUS-16_ends-with-me_master.mp3",
+        "integrated_lufs": -15.6,
+        "size_mb": 2.75,
+        "sha256": "e4ae31f26d52777e32d628c2042920fd3d437cac2576164a20cbedbdc3e7e224",
+        "sha256_16": "e4ae31f26d52777e",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-16_ends-with-me_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      }
+    },
+    {
+      "id": "MUS-17",
+      "wave": 3,
+      "title": "Open Hands, Steady Heart",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Hesitant tenderness -> honest warmth -> steady open connection",
+      "best_for": "relational repair, co-regulation, intimacy without self-abandonment",
+      "instrumentation": "Fingerpicked warm nylon acoustic guitar + close-mic felt piano + airy shakuhachi phrases + low cello sustain",
+      "tags": [
+        "relationships",
+        "co-regulation",
+        "repair",
+        "women",
+        "men"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-17_open-hands-steady-heart_voice-bed.mp3",
+        "integrated_lufs": -26.3,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256": "f3c3e1488167e93083395e7805e60baa5d9d52db075aa8f46c80cf65df061405",
+        "sha256_16": "f3c3e1488167e930",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-17_open-hands-steady-heart_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      },
+      "master": {
+        "path": "music/masters/MUS-17_open-hands-steady-heart_master.mp3",
+        "integrated_lufs": -16.3,
+        "size_mb": 2.75,
+        "sha256": "72360ccc43d4a647f7ece95a51e31396b032dee014c91ad4f338f3abdeb4d898",
+        "sha256_16": "72360ccc43d4a647",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-17_open-hands-steady-heart_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      }
+    },
+    {
+      "id": "MUS-18",
+      "wave": 3,
+      "title": "Before You React",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Taut alert focus -> spacious breath gap -> composed grounded agency",
+      "best_for": "the somatic pause before reacting, pattern interrupts, calm authority in hard moments",
+      "instrumentation": "Muted low Japanese wooden resonance pulse (60 BPM) + restrained felt piano motif + warm bowed cello",
+      "tags": [
+        "somatic-pause",
+        "composure",
+        "anger",
+        "martial-arts",
+        "clarity"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-18_before-you-react_voice-bed.mp3",
+        "integrated_lufs": -26.1,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256": "5732853be77ccbee978f73da3f8e0f20339ccd3850f3dff14cf502515a77a928",
+        "sha256_16": "5732853be77ccbee",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-18_before-you-react_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      },
+      "master": {
+        "path": "music/masters/MUS-18_before-you-react_master.mp3",
+        "integrated_lufs": -16.1,
+        "size_mb": 2.75,
+        "sha256": "612574d4d06e05e773b6caea7ca4caa4d03d66a172d4f23ff266e7aabe9f5378",
+        "sha256_16": "612574d4d06e05e7",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-18_before-you-react_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      }
+    },
+    {
+      "id": "MUS-19",
+      "wave": 3,
+      "title": "Ordinary Morning",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Gentle waking -> quiet gratitude -> effortless everyday presence",
+      "best_for": "living from ease after heavy seasons, sunlit lightness, everyday grounded joy",
+      "instrumentation": "Sunlit upright felt piano + delicate sparkling koto filigree + soft warm bowed double bass",
+      "tags": [
+        "gratitude",
+        "lightness",
+        "everyday-peace",
+        "women",
+        "men"
+      ],
+      "duration_s": 120.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-19_ordinary-morning_voice-bed.mp3",
+        "integrated_lufs": -26.6,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 2.75,
+        "sha256": "fe8ab192c37d58cf7a9940bc90826ebc271d768da4dd1be53e1ebe94d8c9a746",
+        "sha256_16": "fe8ab192c37d58cf",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-19_ordinary-morning_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      },
+      "master": {
+        "path": "music/masters/MUS-19_ordinary-morning_master.mp3",
+        "integrated_lufs": -16.5,
+        "size_mb": 2.75,
+        "sha256": "07279a74d1e762984b81aa19a050fda199d9d4317538c675abfd68fd5f185922",
+        "sha256_16": "07279a74d1e76298",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-19_ordinary-morning_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      }
+    },
+    {
+      "id": "MUS-20",
+      "wave": 3,
+      "title": "Still Water, Deep Roots",
+      "attribution_required": false,
+      "japanese_acoustic_elements": true,
+      "emotional_arc": "Unhurried dusk stillness, loop-friendly meditative acoustic texture",
+      "best_for": "extended 150s YouTube long-form ambient bed, deep coaching essays, Shingon contemplation",
+      "instrumentation": "Sustained warm low cello drones + ultra-sparse felt piano + subtle distant shakuhachi + warm cedar room air",
+      "tags": [
+        "youtube-longform",
+        "shingon",
+        "contemplative",
+        "ambient",
+        "women",
+        "men"
+      ],
+      "duration_s": 150.0,
+      "voice_ready": {
+        "path": "music/voice-ready/MUS-20_still-water-deep-roots_voice-bed.mp3",
+        "integrated_lufs": -25.5,
+        "vocal_pocket_eq_hz": [
+          900,
+          2400
+        ],
+        "size_mb": 3.43,
+        "sha256": "8d7ed446ed3dcde518418e7939938ecb4e75584832a59239d1b93edddf139391",
+        "sha256_16": "8d7ed446ed3dcde5",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-20_still-water-deep-roots_voice-bed.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
+      },
+      "master": {
+        "path": "music/masters/MUS-20_still-water-deep-roots_master.mp3",
+        "integrated_lufs": -15.4,
+        "size_mb": 3.43,
+        "sha256": "e4e1b033837058cc0a83e1d32648d6011e6f26a25d7f7146ce79508c722931c8",
+        "sha256_16": "e4e1b033837058cc",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MUS-20_still-water-deep-roots_master.mp3",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       }
     }
   ],
@@ -621,7 +822,7 @@
         "size_mb": 4.25,
         "sha256_16": "b5ca34f60d4b8fce",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-01_morning-shoji-light_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-01_morning-shoji-light_16x9.mp4",
@@ -632,7 +833,7 @@
         "size_mb": 4.13,
         "sha256_16": "6cc4d6cbb71993fa",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-01_morning-shoji-light_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -658,7 +859,7 @@
         "size_mb": 3.57,
         "sha256_16": "827a587ff8434fc5",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-02_rain-eucalyptus-window_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-02_rain-eucalyptus-window_16x9.mp4",
@@ -669,7 +870,7 @@
         "size_mb": 11.24,
         "sha256_16": "3ec28b90be06bfd3",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-02_rain-eucalyptus-window_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -695,7 +896,7 @@
         "size_mb": 3.84,
         "sha256_16": "512db0b9686d061b",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-03_unclenching-hand-timber_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-03_unclenching-hand-timber_16x9.mp4",
@@ -706,7 +907,7 @@
         "size_mb": 7.33,
         "sha256_16": "ebe640b95071922e",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-03_unclenching-hand-timber_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -732,7 +933,7 @@
         "size_mb": 3.23,
         "sha256_16": "fd99ae8f6b4c510b",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-04_warm-tea-steam-morning_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-04_warm-tea-steam-morning_16x9.mp4",
@@ -743,7 +944,7 @@
         "size_mb": 2.83,
         "sha256_16": "8c3b01903a15149e",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-04_warm-tea-steam-morning_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -769,7 +970,7 @@
         "size_mb": 3.7,
         "sha256_16": "93663a11f06d43d4",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-05_misty-bushland-dawn_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-05_misty-bushland-dawn_16x9.mp4",
@@ -780,7 +981,7 @@
         "size_mb": 6.77,
         "sha256_16": "5dab8002fe00b3ab",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-05_misty-bushland-dawn_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -806,7 +1007,7 @@
         "size_mb": 7.57,
         "sha256_16": "7ba7aea43cbd96fa",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-06_golden-ocean-ripples_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-06_golden-ocean-ripples_16x9.mp4",
@@ -817,7 +1018,7 @@
         "size_mb": 6.51,
         "sha256_16": "b413f9891a68d455",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-06_golden-ocean-ripples_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -843,7 +1044,7 @@
         "size_mb": 4.03,
         "sha256_16": "90f0aa37ee777490",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-07_dust-motes-timber-room_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-07_dust-motes-timber-room_16x9.mp4",
@@ -854,7 +1055,7 @@
         "size_mb": 5.86,
         "sha256_16": "f114e7b8162e50c0",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-07_dust-motes-timber-room_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -880,7 +1081,7 @@
         "size_mb": 6.9,
         "sha256_16": "009ac52bb3d8de74",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-08_hand-on-chest-breath_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-08_hand-on-chest-breath_16x9.mp4",
@@ -891,7 +1092,7 @@
         "size_mb": 7.07,
         "sha256_16": "e80f069148756424",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-08_hand-on-chest-breath_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -917,7 +1118,7 @@
         "size_mb": 5.68,
         "sha256_16": "40b5822716bf9707",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-09_phone-facedown-evening_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-09_phone-facedown-evening_16x9.mp4",
@@ -928,7 +1129,7 @@
         "size_mb": 7.63,
         "sha256_16": "1efc3aab8f62d6f5",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-09_phone-facedown-evening_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -954,7 +1155,7 @@
         "size_mb": 8.5,
         "sha256_16": "a91eb15567f5b764",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-10_dappled-sunlight-leaves_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-10_dappled-sunlight-leaves_16x9.mp4",
@@ -965,7 +1166,7 @@
         "size_mb": 10.85,
         "sha256_16": "826cb1064d41b4aa",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/BRO-10_dappled-sunlight-leaves_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "wave": 1
     },
@@ -994,7 +1195,7 @@
         "sha256": "a5cc97b9539a8dc07d1fd192ca4089e93d2ec45a8f97f587344656af3b3c2a3e",
         "sha256_16": "a5cc97b9539a8dc0",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-11_matchstick-strike-dusk_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-11_matchstick-strike-dusk_16x9.mp4",
@@ -1006,7 +1207,7 @@
         "sha256": "cd316cc56efaac4786823ec178a8d43b0b8103088a184fbb937a82fd12eea540",
         "sha256_16": "cd316cc56efaac47",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-11_matchstick-strike-dusk_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       }
     },
     {
@@ -1033,7 +1234,7 @@
         "sha256": "6e4b1acd1e9ca0f0a81c00a47e0e5057c85ae7886f530f202f20821a89238bae",
         "sha256_16": "6e4b1acd1e9ca0f0",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-12_cedar-incense-smoke_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-12_cedar-incense-smoke_16x9.mp4",
@@ -1045,7 +1246,7 @@
         "sha256": "0dec11aeee6d1971a6b51bb91a9fe636fce3a6a690b03f58047adbd6390fd65e",
         "sha256_16": "0dec11aeee6d1971",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-12_cedar-incense-smoke_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       }
     },
     {
@@ -1072,7 +1273,7 @@
         "sha256": "6b506e3af7c4852c12e94fcc97101d1d1e4760e037726b985665cf13a7c7aa73",
         "sha256_16": "6b506e3af7c4852c",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-13_sumi-ink-water-bloom_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-13_sumi-ink-water-bloom_16x9.mp4",
@@ -1084,7 +1285,7 @@
         "sha256": "39427d654b3ef63af2b185336bcf6eda4379aa3e3472207dcbd3bc7511044829",
         "sha256_16": "39427d654b3ef63a",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-13_sumi-ink-water-bloom_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       }
     },
     {
@@ -1111,7 +1312,7 @@
         "sha256": "2dca3114bc75eab3d0d887ad18ad799d3f2e61f2d8f4b088c55d58da83f1d668",
         "sha256_16": "2dca3114bc75eab3",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-14_bare-feet-grounding-timber_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-14_bare-feet-grounding-timber_16x9.mp4",
@@ -1123,7 +1324,7 @@
         "sha256": "2e37858b5d87b584b4761a98e290507c30a34ddecc6c77749bc4b3b49777feb6",
         "sha256_16": "2e37858b5d87b584",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-14_bare-feet-grounding-timber_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       }
     },
     {
@@ -1150,7 +1351,7 @@
         "sha256": "8c1e699954bb1feb966bee48e3cd094a10796b266948b3d6808987310024cd18",
         "sha256_16": "8c1e699954bb1feb",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-15_pen-pause-linen-journal_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-15_pen-pause-linen-journal_16x9.mp4",
@@ -1162,7 +1363,7 @@
         "sha256": "cbbcf43d97ded533737b0f4aa18ac7e840a5677db03650ce40c17561b0e59e91",
         "sha256_16": "cbbcf43d97ded533",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-15_pen-pause-linen-journal_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       }
     },
     {
@@ -1189,7 +1390,7 @@
         "sha256": "c6f61928e1e825fbe2baab240c41cfc1a1b0884f599e47ae4790ae4605dc8dd7",
         "sha256_16": "c6f61928e1e825fb",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-16_quiet-dojo-sunlight_9x16.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "landscape_16x9": {
         "path": "b-roll/16x9/BRO-16_quiet-dojo-sunlight_16x9.mp4",
@@ -1201,7 +1402,242 @@
         "sha256": "555b86a9f71fd68cec50a50ee7fe3db1f8150f2bf1a547e836a61dff023e1163",
         "sha256_16": "555b86a9f71fd68c",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/BRO-16_quiet-dojo-sunlight_16x9.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
+      }
+    },
+    {
+      "id": "BRO-17",
+      "wave": 3,
+      "title": "Matchstick Flame & Smoke Wisp (Closing Bookend)",
+      "description": "Macro close-up of a steady warm amber match flame gently extinguished into a single delicate silver smoke wisp rising into charcoal dusk.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "signature-close",
+        "matchstick",
+        "letting-go",
+        "reflection",
+        "women",
+        "men"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-17_matchstick-flame-smoke-wisp_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 4.93,
+        "sha256": "7482c3b733407169944ca51c85b57920adfa088ced84f838b9923415f3385cf5",
+        "sha256_16": "7482c3b733407169",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-17_matchstick-flame-smoke-wisp_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-17_matchstick-flame-smoke-wisp_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 11.84,
+        "sha256": "1867935bf114325ce96db0a62d670d5612b93d25b85acb194fd06349f0b342de",
+        "sha256_16": "1867935bf114325c",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-17_matchstick-flame-smoke-wisp_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
+      }
+    },
+    {
+      "id": "BRO-18",
+      "wave": 3,
+      "title": "Kintsugi Gold Seam on Warm Ceramic",
+      "description": "Slow macro drift across a handmade dark charcoal stoneware bowl mended with a thin matte gold kintsugi seam catching soft golden morning sunlight.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "generational-healing",
+        "repair",
+        "wabi-sabi",
+        "japanese-heritage",
+        "resilience"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-18_kintsugi-gold-seam-ceramic_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 7.84,
+        "sha256": "d3704e32c9ec384e2c6a539d024cc69103b3910bdd549a1ac65ca01923a8691a",
+        "sha256_16": "d3704e32c9ec384e",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-18_kintsugi-gold-seam-ceramic_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-18_kintsugi-gold-seam-ceramic_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 8.28,
+        "sha256": "2deb731f2ba71b1ed85c6e844038cbb4adf510161327193c1da278c6f6762398",
+        "sha256_16": "2deb731f2ba71b1e",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-18_kintsugi-gold-seam-ceramic_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
+      }
+    },
+    {
+      "id": "BRO-19",
+      "wave": 3,
+      "title": "Two Hands Resting Quietly on Linen",
+      "description": "Intimate tabletop close-up of two calm hands resting palm-down on sunlit cream linen, one gently shifting an inch closer until fingertips rest lightly nearby without gripping.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "relationships",
+        "co-regulation",
+        "safety",
+        "women",
+        "men"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-19_two-hands-resting-linen_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 7.06,
+        "sha256": "266689aa29e35964c9b1c0b16a908922a8a50301cb72522ca5b4a57b8293ac50",
+        "sha256_16": "266689aa29e35964",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-19_two-hands-resting-linen_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-19_two-hands-resting-linen_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 8.77,
+        "sha256": "de4c8a4346e0c7dff67ac5f94d78024aed62e210907ea74bdd177e3efde413f7",
+        "sha256_16": "de4c8a4346e0c7df",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-19_two-hands-resting-linen_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
+      }
+    },
+    {
+      "id": "BRO-20",
+      "wave": 3,
+      "title": "Slow Tea Pour into Stoneware Cup",
+      "description": "Matte black Japanese cast-iron teapot pouring a slow amber ribbon of hot tea into a cream stoneware cup with delicate backlit morning steam.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "ritual",
+        "slowing-down",
+        "self-care",
+        "japanese-heritage",
+        "morning"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-20_slow-tea-pour-stoneware_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 4.9,
+        "sha256": "0d6df2987de21d232d03472bc1169759ebfda39828252796e5560a4ca98025c3",
+        "sha256_16": "0d6df2987de21d23",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-20_slow-tea-pour-stoneware_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-20_slow-tea-pour-stoneware_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 3.92,
+        "sha256": "cfa27b83f3b18b65d04d55c2e9f9665169a71e2c6c816207588892376e35291e",
+        "sha256_16": "cfa27b83f3b18b65",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-20_slow-tea-pour-stoneware_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
+      }
+    },
+    {
+      "id": "BRO-21",
+      "wave": 3,
+      "title": "Morning Light Across Linen Curtains",
+      "description": "Sheer unbleached linen curtains gently billowing beside a warm timber window as golden Australian morning sunlight and eucalyptus shadows spill across pale floorboards.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "everyday-peace",
+        "new-chapter",
+        "lightness",
+        "australian-landscape",
+        "hope"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-21_morning-linen-curtains_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 6.28,
+        "sha256": "ef7611a48939e4d79b58a5d77dde26a5269ca469ea4b4116c0185689d73ed864",
+        "sha256_16": "ef7611a48939e4d7",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-21_morning-linen-curtains_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-21_morning-linen-curtains_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 9.2,
+        "sha256": "efa73946385763b64b8534e31fbcbb79588025cde1898d80b5e099438b7d8af1",
+        "sha256_16": "efa73946385763b6",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-21_morning-linen-curtains_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
+      }
+    },
+    {
+      "id": "BRO-22",
+      "wave": 3,
+      "title": "River Stone Settling in Clear Water",
+      "description": "Smooth dark river stone resting completely unmoved beneath crystal-clear shallow creek water as golden sunlit caustics glide over the surface.",
+      "silent": true,
+      "contains_identifiable_faces": false,
+      "tags": [
+        "grounding",
+        "shingon",
+        "clarity",
+        "somatic-pause",
+        "youtube-longform"
+      ],
+      "portrait_9x16": {
+        "path": "b-roll/9x16/BRO-22_river-stone-clear-water_9x16.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 14.07,
+        "sha256": "7f85b491b05781bbc59b44c37954e8c02813e9231557fb109712a94e459c850a",
+        "sha256_16": "7f85b491b05781bb",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-22_river-stone-clear-water_9x16.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
+      },
+      "landscape_16x9": {
+        "path": "b-roll/16x9/BRO-22_river-stone-clear-water_16x9.mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "duration_s": 8.04,
+        "size_mb": 15.08,
+        "sha256": "050d93fcdc910b8d5b1b69b120b39094384e7a44dd25a4baaf23659b0b73751c",
+        "sha256_16": "050d93fcdc910b8d",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/BRO-22_river-stone-clear-water_16x9.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       }
     }
   ],
@@ -1225,7 +1661,7 @@
         "size_mb": 0.98,
         "sha256_16": "2e9a2e4b77ab7057",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-01_five-step-return-to-self_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": null,
       "wave": 1
@@ -1251,7 +1687,7 @@
         "size_mb": 0.59,
         "sha256_16": "1492e5b20fa6e953",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-02_nervous-system-curve_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": null,
       "wave": 1
@@ -1274,7 +1710,7 @@
         "size_mb": 0.7,
         "sha256_16": "0ee72635340b0ff0",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-03_somatic-body-map_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": null,
       "wave": 1
@@ -1299,7 +1735,7 @@
         "size_mb": 0.23,
         "sha256_16": "00d9cd5552c4db15",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-04_editorial-hook-top_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": {
         "path": "motion-graphics/alpha/MG-04_editorial-hook-top_alpha.webm",
@@ -1310,7 +1746,7 @@
         "size_mb": 0.87,
         "sha256_16": "d1741bcaa6432d14",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-04_editorial-hook-top_alpha.webm",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "wave": 1
     },
@@ -1335,7 +1771,7 @@
         "size_mb": 0.09,
         "sha256_16": "f9d028170b66a2af",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-05_step-chapter-badge_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": {
         "path": "motion-graphics/alpha/MG-05_step-chapter-badge_alpha.webm",
@@ -1346,7 +1782,7 @@
         "size_mb": 0.07,
         "sha256_16": "f02e56fc09ccac37",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-05_step-chapter-badge_alpha.webm",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "wave": 1
     },
@@ -1371,7 +1807,7 @@
         "size_mb": 0.79,
         "sha256_16": "6d87554e711e581a",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-06_archival-photo-frame_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": {
         "path": "motion-graphics/alpha/MG-06_archival-photo-frame_alpha.webm",
@@ -1382,7 +1818,7 @@
         "size_mb": 0.39,
         "sha256_16": "40f7148a65c36bdd",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-06_archival-photo-frame_alpha.webm",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "wave": 1
     },
@@ -1406,7 +1842,7 @@
         "size_mb": 0.17,
         "sha256_16": "a2000efe79b4565f",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-07_closing-reflection-card_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": {
         "path": "motion-graphics/alpha/MG-07_closing-reflection-card_alpha.webm",
@@ -1417,7 +1853,7 @@
         "size_mb": 0.15,
         "sha256_16": "d139e91d18d63dde",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-07_closing-reflection-card_alpha.webm",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "wave": 1
     },
@@ -1440,7 +1876,7 @@
         "size_mb": 1.11,
         "sha256_16": "15be37cfaf104a49",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-08_breath-vignette-and-grain_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": {
         "path": "motion-graphics/alpha/MG-08_breath-vignette-and-grain_alpha.webm",
@@ -1451,7 +1887,7 @@
         "size_mb": 7.68,
         "sha256_16": "c00a0c9dde32c6fe",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.0-return-to-self-library/MG-08_breath-vignette-and-grain_alpha.webm",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "wave": 1
     },
@@ -1478,7 +1914,7 @@
         "sha256": "5c00d3ba384541ff1a53f424069dc7e6c4841a98fe2eaa8257c4833e8475cc50",
         "sha256_16": "5c00d3ba384541ff",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MG-09_match-strike-hook_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": {
         "path": "motion-graphics/alpha/MG-09_match-strike-hook_alpha.webm",
@@ -1490,7 +1926,7 @@
         "sha256": "b27d5fc81beba7c13c4ab8b7f0ecd32db3c4e9f78b029f2118168a23074c1c5d",
         "sha256_16": "b27d5fc81beba7c1",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MG-09_match-strike-hook_alpha.webm",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       }
     },
     {
@@ -1514,7 +1950,7 @@
         "sha256": "938a2e0bf7d17f90461b186cda8da5d2f22435c1f1e1d5ad4d9a698cb519da6c",
         "sha256_16": "938a2e0bf7d17f90",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MG-10_tension-to-openness-thread_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": {
         "path": "motion-graphics/alpha/MG-10_tension-to-openness-thread_alpha.webm",
@@ -1526,7 +1962,7 @@
         "sha256": "93f801266e0152f11502179d9e78d2fe2f6f68b99c1a95d9c70c91a9ba92e1ff",
         "sha256_16": "93f801266e0152f1",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MG-10_tension-to-openness-thread_alpha.webm",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       }
     },
     {
@@ -1551,7 +1987,7 @@
         "sha256": "2e9ad2899c9d87b4ce965e1eb57bc05f635f3300efefec01dc37050c217e63ba",
         "sha256_16": "2e9ad2899c9d87b4",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MG-11_quiet-question-card_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": {
         "path": "motion-graphics/alpha/MG-11_quiet-question-card_alpha.webm",
@@ -1563,7 +1999,7 @@
         "sha256": "008b0fe79a0d827e502c8538ad508d52675514d330cf57f518f1ab505bb74777",
         "sha256_16": "008b0fe79a0d827e",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MG-11_quiet-question-card_alpha.webm",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       }
     },
     {
@@ -1587,7 +2023,7 @@
         "sha256": "a8dd346082a9fb471b59e32463ab8b3f48c74f499e26bc4b8cf77f5da03ecacb",
         "sha256_16": "a8dd346082a9fb47",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MG-12_boundary-self-trust-circle_preview.mp4",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       },
       "alpha_webm": {
         "path": "motion-graphics/alpha/MG-12_boundary-self-trust-circle_alpha.webm",
@@ -1599,7 +2035,152 @@
         "sha256": "d72be6e1be8f118be8596c8e27764b61dbd0e54d918e8a132a52fec43c985fcf",
         "sha256_16": "d72be6e1be8f118b",
         "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/MG-12_boundary-self-trust-circle_alpha.webm",
-        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
+      }
+    },
+    {
+      "id": "MG-13",
+      "wave": 3,
+      "title": "The Pause Gap (Stimulus -> Space -> Choice)",
+      "type": "full_frame_or_alpha",
+      "description": "A brisk terracotta reactive impulse rushes in from the left, meets a warm breathing ember gap that widens calmly at center, and exits smoothly as a serene sage ribbon.",
+      "template_path": "motion-graphics/templates/MG-13_the-pause-gap.html",
+      "query_params": [
+        "bg (paper|dark|transparent)",
+        "whisper (optional italic line)"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-13_the-pause-gap_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 7.5,
+        "size_mb": 0.28,
+        "sha256": "03cf1bc34afaef94f67b01055011f62e9a08f6dcf08880a8072dc62c70a82b61",
+        "sha256_16": "03cf1bc34afaef94",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MG-13_the-pause-gap_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
+      },
+      "alpha_webm": {
+        "path": "motion-graphics/alpha/MG-13_the-pause-gap_alpha.webm",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 7.5,
+        "size_mb": 0.19,
+        "sha256": "e55cd556abbb5896a2a9f4ed9656f904ec9759e6041a82e3f51d73863e0b8049",
+        "sha256_16": "e55cd556abbb5896",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MG-13_the-pause-gap_alpha.webm",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
+      }
+    },
+    {
+      "id": "MG-14",
+      "wave": 3,
+      "title": "Generational Pattern Shift (Lineage Thread)",
+      "type": "full_frame_or_alpha",
+      "description": "Three faint repeating terracotta echo waves descend from above, anchor into a single warm glowing ember at center, and transform downward into one clear, open sage channel.",
+      "template_path": "motion-graphics/templates/MG-14_generational-pattern-shift.html",
+      "query_params": [
+        "bg (paper|dark|transparent)",
+        "whisper (optional italic line)"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-14_generational-pattern-shift_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 8.0,
+        "size_mb": 0.41,
+        "sha256": "714343be999723a842cc7b0e313339ee24a22462f2d39df838d58814a24b9b1e",
+        "sha256_16": "714343be999723a8",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MG-14_generational-pattern-shift_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
+      },
+      "alpha_webm": {
+        "path": "motion-graphics/alpha/MG-14_generational-pattern-shift_alpha.webm",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 8.0,
+        "size_mb": 0.28,
+        "sha256": "a7278f0f425a6aa7f70e3b158e9150a357e993503db69053670826f1c929dfa7",
+        "sha256_16": "a7278f0f425a6aa7",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MG-14_generational-pattern-shift_alpha.webm",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
+      }
+    },
+    {
+      "id": "MG-15",
+      "wave": 3,
+      "title": "Two-Circle Co-Regulation",
+      "type": "full_frame_or_alpha",
+      "description": "Two organic hand-drawn circles (terracotta and sage) settle from braced wobble into synchronised calm breathing and gently overlap while each keeps its intact glowing center.",
+      "template_path": "motion-graphics/templates/MG-15_two-circle-co-regulation.html",
+      "query_params": [
+        "bg (paper|dark|transparent)",
+        "whisper (optional italic line)"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-15_two-circle-co-regulation_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 8.0,
+        "size_mb": 0.44,
+        "sha256": "71dc81005aad0ebd341f4e6e7b965599c25e174a678f43b1a180b5792d0b50e7",
+        "sha256_16": "71dc81005aad0ebd",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MG-15_two-circle-co-regulation_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
+      },
+      "alpha_webm": {
+        "path": "motion-graphics/alpha/MG-15_two-circle-co-regulation_alpha.webm",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 8.0,
+        "size_mb": 0.35,
+        "sha256": "995e604b29c562d4a0521eaa613c86f7498348453cf6848bc2b38b40c7a63438",
+        "sha256_16": "995e604b29c562d4",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MG-15_two-circle-co-regulation_alpha.webm",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
+      }
+    },
+    {
+      "id": "MG-16",
+      "wave": 3,
+      "title": "Minimal Series / Chapter Opener (Match-Ember Rule)",
+      "type": "full_frame_or_alpha",
+      "description": "Warm amber match-ember ignites on the left, draws one hairline cedar-gold rule cleanly across the safe zone, and reveals a muted series eyebrow above an editorial Cormorant Garamond title.",
+      "template_path": "motion-graphics/templates/MG-16_minimal-series-opener.html",
+      "query_params": [
+        "bg (dark|paper|transparent)",
+        "eyebrow (series label)",
+        "title (HTML with <em>)"
+      ],
+      "preview_mp4": {
+        "path": "motion-graphics/previews/MG-16_minimal-series-opener_preview.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 4.5,
+        "size_mb": 0.21,
+        "sha256": "93a9908374e7e612bf9e02f249e2ef6724aa7a0f293c331b49c82fab9dc6df17",
+        "sha256_16": "93a9908374e7e612",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MG-16_minimal-series-opener_preview.mp4",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
+      },
+      "alpha_webm": {
+        "path": "motion-graphics/alpha/MG-16_minimal-series-opener_alpha.webm",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration_s": 4.5,
+        "size_mb": 0.77,
+        "sha256": "633c232bea079d8e17853e3cdd4c0dc604d415ce4aa94969e2a2877804867f66",
+        "sha256_16": "633c232bea079d8e",
+        "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/MG-16_minimal-series-opener_alpha.webm",
+        "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       }
     }
   ],
@@ -1624,7 +2205,7 @@
       "sha256": "1ea2b9c3b8dc0edd324282c636f35a15cc5e6b6512f06067f0a25fdc3910269e",
       "sha256_16": "1ea2b9c3b8dc0edd",
       "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/SFX-01_matchstick-strike-ignition.mp3",
-      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-sfx.zip"
+      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-sfx.zip"
     },
     {
       "id": "SFX-02",
@@ -1646,7 +2227,7 @@
       "sha256": "10461cb50542788683bf69d8c86f25f91c1e4f8a8f937b10c68b00fb908639e8",
       "sha256_16": "10461cb505427886",
       "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/SFX-02_rin-bell-soft-exhale.mp3",
-      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-sfx.zip"
+      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-sfx.zip"
     },
     {
       "id": "SFX-03",
@@ -1668,7 +2249,7 @@
       "sha256": "03a7d513341eb5c194fd06b378183b8b36435291e55d29e91a1090ba27596724",
       "sha256_16": "03a7d513341eb5c1",
       "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/SFX-03_warm-wood-tap-pause.mp3",
-      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-sfx.zip"
+      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-sfx.zip"
     },
     {
       "id": "SFX-04",
@@ -1690,38 +2271,129 @@
       "sha256": "324cf31db2fcb8780e7f88a0259a59ffefd45e29e4ff0966da1296b1ba7808fc",
       "sha256_16": "324cf31db2fcb878",
       "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/SFX-04_archival-paper-turn.mp3",
-      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-sfx.zip"
+      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-sfx.zip"
+    },
+    {
+      "id": "SFX-05",
+      "wave": 3,
+      "title": "Match Flame Gentle Blow-Out",
+      "description": "Poetic closing bookend to SFX-01: soft calm breath extinguishing a small match flame into warm quiet room stillness.",
+      "recommended_use": "Pairs directly with BRO-17 matchstick flame & smoke wisp, closing hooks, or emotional release.",
+      "attribution_required": false,
+      "tags": [
+        "signature-close",
+        "matchstick",
+        "letting-go",
+        "foley"
+      ],
+      "path": "sfx/masters/SFX-05_match-flame-blowout.mp3",
+      "duration_s": 3.5,
+      "integrated_lufs": -21.9,
+      "size_mb": 0.08,
+      "sha256": "e96ec2a17ed13d83e1ec577701b329321be2415d06253e17acdfdcdb9b401cf0",
+      "sha256_16": "e96ec2a17ed13d83",
+      "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/SFX-05_match-flame-blowout.mp3",
+      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-sfx.zip"
+    },
+    {
+      "id": "SFX-06",
+      "wave": 3,
+      "title": "Warm Tea Pour into Stoneware",
+      "description": "Close-mic hot tea pouring slowly from a cast-iron teapot into a handmade stoneware cup, tapering to quiet stillness.",
+      "recommended_use": "Pairs directly with BRO-20 slow tea pour, BRO-04 tea steam, and grounding ritual openings.",
+      "attribution_required": false,
+      "tags": [
+        "ritual",
+        "grounding",
+        "tea",
+        "foley"
+      ],
+      "path": "sfx/masters/SFX-06_warm-tea-pour-ceramic.mp3",
+      "duration_s": 4.51,
+      "integrated_lufs": -21.6,
+      "size_mb": 0.1,
+      "sha256": "44913c7b86ca5376cfe454cba953917785d4935cde0221e4ca6c668afbc69018",
+      "sha256_16": "44913c7b86ca5376",
+      "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/SFX-06_warm-tea-pour-ceramic.mp3",
+      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-sfx.zip"
+    },
+    {
+      "id": "SFX-07",
+      "wave": 3,
+      "title": "Slow Somatic Exhale",
+      "description": "Unforced, calm natural breath out releasing tension slowly in a warm timber room.",
+      "recommended_use": "Pairs with MG-13 pause gap, MG-08 breath rings, MG-10 unravelling thread, and somatic pauses.",
+      "attribution_required": false,
+      "tags": [
+        "somatic",
+        "exhale",
+        "pause",
+        "nervous-system"
+      ],
+      "path": "sfx/masters/SFX-07_slow-somatic-exhale.mp3",
+      "duration_s": 4.03,
+      "integrated_lufs": -18.8,
+      "size_mb": 0.09,
+      "sha256": "e1a364bb8eb2d4b46022644b9855f230e40b11cb10b76813dc81c4da403626c9",
+      "sha256_16": "e1a364bb8eb2d4b4",
+      "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/SFX-07_slow-somatic-exhale.mp3",
+      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-sfx.zip"
+    },
+    {
+      "id": "SFX-08",
+      "wave": 3,
+      "title": "Sliding Shoji Screen Close",
+      "description": "Traditional Japanese cedar-and-paper shoji screen gliding smoothly shut with a soft muted wood settle.",
+      "recommended_use": "Subtle chapter transition for MG-16 series opener or leaving external noise outside.",
+      "attribution_required": false,
+      "tags": [
+        "chapter-cue",
+        "shoji",
+        "japanese-heritage",
+        "transition"
+      ],
+      "path": "sfx/masters/SFX-08_shoji-screen-slide.mp3",
+      "duration_s": 3.5,
+      "integrated_lufs": -21.2,
+      "size_mb": 0.08,
+      "sha256": "bb2ac08ed24e72c019a6bf40c498690003b9cf009c0a99f74c7bc5b5a7e7391b",
+      "sha256_16": "bb2ac08ed24e72c0",
+      "download_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/SFX-08_shoji-screen-slide.mp3",
+      "bundle_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-sfx.zip"
     }
   ],
   "release": {
-    "tag": "v1.1-return-to-self-library",
-    "previous_tag": "v1.0-return-to-self-library",
-    "release_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/tag/v1.1-return-to-self-library",
+    "tag": "v1.2-return-to-self-library",
+    "previous_tags": [
+      "v1.0-return-to-self-library",
+      "v1.1-return-to-self-library"
+    ],
+    "release_url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/tag/v1.2-return-to-self-library",
     "bundles": {
       "music": {
         "filename": "return-to-self-music.zip",
-        "size_mb": 83.59,
-        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-music.zip"
+        "size_mb": 112.37,
+        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-music.zip"
       },
       "sfx": {
         "filename": "return-to-self-sfx.zip",
-        "size_mb": 0.36,
-        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-sfx.zip"
+        "size_mb": 0.71,
+        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-sfx.zip"
       },
       "broll_9x16": {
         "filename": "return-to-self-broll-9x16.zip",
-        "size_mb": 87.97,
-        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-9x16.zip"
+        "size_mb": 132.96,
+        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-9x16.zip"
       },
       "broll_16x9": {
         "filename": "return-to-self-broll-16x9.zip",
-        "size_mb": 114.01,
-        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-broll-16x9.zip"
+        "size_mb": 171.02,
+        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-broll-16x9.zip"
       },
       "motion_graphics": {
         "filename": "return-to-self-motion-graphics.zip",
-        "size_mb": 17.78,
-        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.1-return-to-self-library/return-to-self-motion-graphics.zip"
+        "size_mb": 20.56,
+        "url": "https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/v1.2-return-to-self-library/return-to-self-motion-graphics.zip"
       }
     }
   }

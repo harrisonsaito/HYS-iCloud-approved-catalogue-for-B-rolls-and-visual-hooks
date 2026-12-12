@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MG-15 Two-Circle Co-Regulation — Minimal</title>
+<style>
+  @font-face { font-family: 'Lora'; src: url('../../brand/fonts/Lora-Italic-Variable.ttf') format('truetype'); font-weight: 400 700; font-style: italic; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F5F0E6; }
+  body.bg-dark { background: #191816; }
+  body.bg-transparent { background: transparent; }
+
+  svg { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+
+  .whisper {
+    position: absolute; left: 95px; right: 125px; top: 1365px; text-align: center;
+    font-family: 'Lora', serif; font-style: italic; font-size: 38px;
+    color: #5C554D; letter-spacing: 0.015em; opacity: 0;
+  }
+  body.bg-dark .whisper, body.bg-transparent .whisper { color: #EAE2D6; text-shadow: 0 2px 16px rgba(15,13,11,0.7); }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="paperLight" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#FDFBF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EDE4D5" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="clayCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F6B268" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#C96F4B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C96F4B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sageCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A8BDA5" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#5E6F5E" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5E6F5E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bridgeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF5DF" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#E7A56B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E7A56B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect id="bgGlow" width="1080" height="1920" fill="url(#paperLight)"/>
+
+  <!-- Subtle warm shared space where the two rings meet -->
+  <ellipse id="sharedGlow" cx="525" cy="910" rx="68" ry="150" fill="url(#bridgeGlow)" opacity="0"/>
+
+  <!-- Left self circle (terracotta) -->
+  <circle id="auraL" cx="350" cy="910" r="65" fill="url(#clayCore)" opacity="0"/>
+  <path id="ringL" d="" fill="rgba(201,111,75,0.045)" stroke="#C96F4B" stroke-width="3.6" stroke-linecap="round" opacity="0"/>
+  <circle id="dotL" cx="350" cy="910" r="8" fill="#C96F4B" opacity="0"/>
+
+  <!-- Right self circle (sage) -->
+  <circle id="auraR" cx="700" cy="910" r="65" fill="url(#sageCore)" opacity="0"/>
+  <path id="ringR" d="" fill="rgba(94,111,94,0.045)" stroke="#5E6F5E" stroke-width="3.6" stroke-linecap="round" opacity="0"/>
+  <circle id="dotR" cx="700" cy="910" r="8" fill="#5E6F5E" opacity="0"/>
+</svg>
+
+<div class="whisper" id="whisper"></div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const bg = params.get('bg') || 'paper';
+if (bg === 'dark') { document.body.classList.add('bg-dark'); document.getElementById('bgGlow').style.display = 'none'; }
+if (bg === 'transparent') { document.body.classList.add('bg-transparent'); document.getElementById('bgGlow').style.display = 'none'; }
+const whisperText = params.get('whisper') || '';
+const whisperEl = document.getElementById('whisper');
+if (whisperText) whisperEl.textContent = whisperText;
+
+const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeInOut = t => { const x = clamp(t); return x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x+2, 3)/2; };
+
+const ringL = document.getElementById('ringL');
+const ringR = document.getElementById('ringR');
+const auraL = document.getElementById('auraL');
+const auraR = document.getElementById('auraR');
+const dotL = document.getElementById('dotL');
+const dotR = document.getElementById('dotR');
+const sharedGlow = document.getElementById('sharedGlow');
+
+function organicCircle(cx, cy, r, wobble, phase) {
+  const N = 84;
+  let d = '';
+  for (let i = 0; i <= N; i++) {
+    const a = (i / N) * Math.PI * 2;
+    const dr = wobble * (Math.sin(a * 3 + phase) * 0.65 + Math.cos(a * 5 - phase * 1.4) * 0.35);
+    const x = cx + Math.cos(a) * (r + dr);
+    const y = cy + Math.sin(a) * (r + dr);
+    d += (i === 0 ? `M ${x.toFixed(1)} ${y.toFixed(1)}` : ` L ${x.toFixed(1)} ${y.toFixed(1)}`);
+  }
+  return d + ' Z';
+}
+
+window.DURATION = 8.0;
+window.WIDTH = 1080;
+window.HEIGHT = 1920;
+
+window.renderAt = function(t) {
+  const enter = easeOut(t / 0.85);
+  const fadeOut = t > 7.15 ? (1 - easeOut((t - 7.15) / 0.85)) : 1.0;
+
+  // Phase 1 (0..2.2s): Two rings start slightly braced/wobbling and separated (dist = 420 -> 260)
+  // Phase 2 (2.2..5.5s): Both settle into calm shared breathing and overlap gracefully without merging centers
+  const settle = easeInOut((t - 1.5) / 2.6);
+  const approach = easeInOut((t - 2.4) / 3.0);
+
+  const halfDist = 215 - approach * 88; // 215px apart -> 127px apart (overlap of ~106px with R=180)
+  const cxL = 525 - halfDist;
+  const cxR = 525 + halfDist;
+
+  // Sync breathing as they co-regulate
+  const breathL = Math.sin(t * 1.55) * 7;
+  const breathR = Math.sin(t * 1.55 + (1 - settle) * 1.8) * 7;
+  const rL = 178 + breathL;
+  const rR = 178 + breathR;
+  const wobble = (1 - settle) * 11 + 1.2;
+
+  ringL.setAttribute('d', organicCircle(cxL, 910, rL, wobble, t * 2.2));
+  ringR.setAttribute('d', organicCircle(cxR, 910, rR, wobble, -t * 2.0 + 1.1));
+  ringL.setAttribute('opacity', (enter * 0.92 * fadeOut).toFixed(3));
+  ringR.setAttribute('opacity', (enter * 0.92 * fadeOut).toFixed(3));
+
+  // Distinct intact glowing centers for each person
+  auraL.setAttribute('cx', cxL.toFixed(1));
+  auraL.setAttribute('r', (58 + breathL * 1.5).toFixed(1));
+  auraL.setAttribute('opacity', (enter * 0.72 * fadeOut).toFixed(3));
+  dotL.setAttribute('cx', cxL.toFixed(1));
+  dotL.setAttribute('opacity', (enter * fadeOut).toFixed(3));
+
+  auraR.setAttribute('cx', cxR.toFixed(1));
+  auraR.setAttribute('r', (58 + breathR * 1.5).toFixed(1));
+  auraR.setAttribute('opacity', (enter * 0.72 * fadeOut).toFixed(3));
+  dotR.setAttribute('cx', cxR.toFixed(1));
+  dotR.setAttribute('opacity', (enter * fadeOut).toFixed(3));
+
+  // Warm glow blooms gently inside the shared overlap lens once circles meet
+  const overlapGlow = easeOut((t - 3.6) / 1.4);
+  sharedGlow.setAttribute('opacity', (overlapGlow * 0.85 * fadeOut).toFixed(3));
+  sharedGlow.setAttribute('ry', (130 + breathL * 2).toFixed(1));
+
+  if (whisperText) {
+    whisperEl.style.opacity = (easeOut((t - 4.7) / 0.85) * fadeOut).toFixed(3);
+  }
+};
+
+if (!window.__HEADLESS__) {
+  let start = null;
+  function tick(ts) {
+    if (!start) start = ts;
+    window.renderAt(((ts - start) / 1000) % window.DURATION);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
