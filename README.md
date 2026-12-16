@@ -12,7 +12,7 @@ One-stop-shop repository for Harrison Saito's **Return to Self** content creatio
 
 ## 1. Approved personal photo and video library
 
-141 selected assets: 115 photos and 26 videos. Updated 10 December 2026.
+146 selected assets: 115 photos and 31 videos. Updated 10 December 2026.
 
 - [Browse and search the photo & video gallery](https://harrisonsaito.github.io/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/)
 - [Download original collection: 118 assets](https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/catalogue-2026-11-22/harrison-media-library.zip)
