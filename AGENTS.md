@@ -4,7 +4,7 @@ This repository is the single source of truth for **any AI editing agent or huma
 
 It unites two curated asset collections:
 
-1. **Approved personal photo & documentary video catalogue (`catalogue.json`)** — 150 real archival photos and documentary videos (father, childhood, dojo, teaching, martial arts, community) with privacy-verified derivatives and direct GitHub Release `downloadUrl` links.
+1. **Approved personal photo & documentary video catalogue (`catalogue.json`)** — 152 real archival photos and documentary videos (father, childhood, dojo, teaching, martial arts, community) with privacy-verified derivatives and direct GitHub Release `downloadUrl` links.
 2. **Return to Self reference media library (`reference-library/MANIFEST.json`, v1.2)** — 20 original zero-attribution Japanese-inflected music tracks (voice-ready beds + full masters, incl. two 150s YouTube long-form beds), 8 organic Foley SFX stingers (incl. matchstick strike ignition & gentle blow-out bookend), 44 silent face-free somatic B-roll clips (22 concepts in 9:16 + 16:9), 16 minimal animation-led motion graphics templates (previews + 13 transparent VP9 alpha overlays), brand tokens, local OFL fonts, `.ass` captions, and a deterministic renderer CLI.
 
 ## First two files to read
