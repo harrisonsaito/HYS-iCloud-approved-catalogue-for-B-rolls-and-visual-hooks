@@ -5,21 +5,21 @@ One-stop-shop repository for Harrison Saito's **Return to Self** content creatio
 ## Start here (for any AI agent or editor)
 
 - [Unified AI handover guide (`AGENTS.md`)](./AGENTS.md) — Instructions for Codex, Claude Code, Cursor, Manus, Gemini, Hyper Frames, or human editors.
-- [Personal photo & video catalogue (`catalogue.json`)](./catalogue.json) — 146 approved personal photos and documentary videos.
+- [Personal photo & video catalogue (`catalogue.json`)](./catalogue.json) — 150 approved personal photos and documentary videos.
 - [Return to Self media manifest (`reference-library/MANIFEST.json`)](./reference-library/MANIFEST.json) — Original music, organic Foley SFX, atmospheric B-roll (9:16 & 16:9), minimal motion graphics, brand tokens, local fonts, and `.ass` subtitles.
 
 ---
 
 ## 1. Approved personal photo and video library
 
-146 selected assets: 115 photos and 31 videos. Updated 16 December 2026.
+150 selected assets: 115 photos and 35 videos. Updated 18 December 2026.
 
 - [Browse and search the photo & video gallery](https://harrisonsaito.github.io/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/)
 - [Download original collection: 118 assets](https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/catalogue-2026-11-22/harrison-media-library.zip)
 - [Download additions: 23 assets](https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/download/catalogue-2026-12-10/harrison-media-additions-2026-12-10.zip)
 - [Machine-readable catalogue](./catalogue.json)
 
-The two ZIPs cover the collection through 10 December. The [training B-roll release](https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/tag/training-broll-2026-12-16) contains the five newer clips. Every catalogue entry has a direct `downloadUrl`, media type, title, narrative uses and SHA256 checksum. Download links supply the selected source file, or the required privacy derivative. Video previews are smaller muted viewing copies and may show only the first 30 seconds. Download links supply full catalogue media. Preserve the supplied privacy edits.
+The two ZIPs cover the collection through 10 December. The [training B-roll release](https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/tag/training-broll-2026-12-16) contains five training clips. The [Seizanji B-roll release](https://github.com/harrisonsaito/HYS-iCloud-approved-catalogue-for-B-rolls-and-visual-hooks/releases/tag/seizanji-broll-2026-12-18) contains four silent, full-resolution documentary excerpts from the 13 September 2026 shoot. Every catalogue entry has a direct `downloadUrl`, media type, title, narrative uses and SHA256 checksum. Download links supply the selected source file, or the required privacy derivative. Video previews are smaller muted viewing copies and may show only the first 30 seconds. Download links supply full catalogue media. Preserve the supplied privacy edits.
 
 ---
 
